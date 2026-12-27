@@ -1,0 +1,112 @@
+[
+ {
+  "name": "clean login screen available",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "login works",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "2 seed notes present before delete",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "delete button opens confirm dialog",
+  "ok": true,
+  "detail": "'删除这篇笔记？'"
+ },
+ {
+  "name": "delete dialog warns irreversible removal",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "delete dialog buttons are tagged",
+  "ok": true,
+  "detail": "['delete_dialog', 'delete_dialog_cancel', 'delete_dialog_confirm']"
+ },
+ {
+  "name": "取消 closes dialog and stays in editor",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "cancel keeps the file on disk",
+  "ok": true,
+  "detail": "['markdown-cheatsheet.md', 'welcome-to-moji.md']"
+ },
+ {
+  "name": "confirm delete closes editor to home",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home count drops to 1 篇 and cheatsheet card is gone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "cheatsheet .md removed from disk",
+  "ok": true,
+  "detail": "['welcome-to-moji.md']"
+ },
+ {
+  "name": "deleting the last note returns to home",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "empty state shown with 0 篇 and guidance + CTA",
+  "ok": true,
+  "detail": "['全部笔记', '还没有笔记', '写下第一条 Markdown 笔记', '新建笔记', '笔记', '新建笔记']"
+ },
+ {
+  "name": "empty state keeps top bar + FAB + tabs",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no .md files remain on disk",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "notes_seeded marker still present after deleting all notes",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "restart auto-logs in",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "after restart still empty (no resurrected seed cards)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "after restart still no .md files",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "no crash/ANR lines for app in logcat",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "final state is clean login page",
+  "ok": true,
+  "detail": ""
+ }
+]

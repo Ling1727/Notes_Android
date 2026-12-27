@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.data.repository.NoteRepositoryImplTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.258Z" hostname="DESKTOP-SN1AAQH" time="0.193">
+  <properties/>
+  <testcase name="existing notes on disk prevent seeding and mark seeding as done" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.012"/>
+  <testcase name="notes are sorted by updatedAt then createdAt then id regardless of disk order" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.018"/>
+  <testcase name="deleting every note never resurrects the samples" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.008"/>
+  <testcase name="concurrent saves are serialized and lose no notes" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.049"/>
+  <testcase name="getById reads complete content from storage even before refresh" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.006"/>
+  <testcase name="save rejects unsafe ids without touching state or files" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.004"/>
+  <testcase name="save round trips special titles and bodies across a repository restart" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.007"/>
+  <testcase name="refresh picks up notes written directly to disk and drops deleted ones" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.005"/>
+  <testcase name="sample timestamps come from the injected clock and stay stable after seeding" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.01"/>
+  <testcase name="sample notes keep their markdown showcase elements without duplicating the title" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.022"/>
+  <testcase name="save inserts updates and publishes the sorted list" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.012"/>
+  <testcase name="notes is empty until refresh is called" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.006"/>
+  <testcase name="delete removes a note from disk and state and ignores unknown ids" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.013"/>
+  <testcase name="first refresh seeds two sample notes and persists the seeded marker" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.01"/>
+  <testcase name="seeding happens once across refreshes and repository instances" classname="com.ling.notes_android.data.repository.NoteRepositoryImplTest" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

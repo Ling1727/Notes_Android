@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.data.repository.SettingsRepositoryImplTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.453Z" hostname="DESKTOP-SN1AAQH" time="0.001">
+  <properties/>
+  <testcase name="theme mode defaults to light when nothing is persisted" classname="com.ling.notes_android.data.repository.SettingsRepositoryImplTest" time="0.0"/>
+  <testcase name="unknown persisted values fall back to light" classname="com.ling.notes_android.data.repository.SettingsRepositoryImplTest" time="0.001"/>
+  <testcase name="setThemeMode persists the mode name and publishes it immediately" classname="com.ling.notes_android.data.repository.SettingsRepositoryImplTest" time="0.0"/>
+  <testcase name="a new instance restores the persisted dark mode" classname="com.ling.notes_android.data.repository.SettingsRepositoryImplTest" time="0.0"/>
+  <testcase name="toggleTheme alternates between light and dark and persists each change" classname="com.ling.notes_android.data.repository.SettingsRepositoryImplTest" time="0.0"/>
+  <testcase name="persisted mode names are matched case insensitively" classname="com.ling.notes_android.data.repository.SettingsRepositoryImplTest" time="0.0"/>
+  <testcase name="state flow keeps emitting the latest mode" classname="com.ling.notes_android.data.repository.SettingsRepositoryImplTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,68 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-27 14:23:38.514
+  package: com.ling.notes_android
+    Historical Process Exit for uid=10220
+        ApplicationExitInfo #0:
+          timestamp=2026-12-27 14:38:33.371 pid=18088 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=198MB description=stop com.ling.notes_android due to clear data state=empty trace=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-27 14:38:10.442 pid=17172 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=202MB description=stop com.ling.notes_android due to installPackageLI state=empty trace=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-27 14:36:10.019 pid=16568 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to from pid 17162 state=empty trace=null
+        ApplicationExitInfo #3:
+          timestamp=2026-12-27 14:34:40.442 pid=14392 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to from pid 16558 state=empty trace=null
+        ApplicationExitInfo #4:
+          timestamp=2026-12-27 14:29:23.235 pid=14205 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to from pid 14383 state=empty trace=null
+        ApplicationExitInfo #5:
+          timestamp=2026-12-27 14:29:02.278 pid=13841 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to from pid 14196 state=empty trace=null
+        ApplicationExitInfo #6:
+          timestamp=2026-12-27 14:28:23.083 pid=13404 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to from pid 13832 state=empty trace=null
+        ApplicationExitInfo #7:
+          timestamp=2026-12-27 14:27:26.640 pid=12962 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to clear data state=empty trace=null
+        ApplicationExitInfo #8:
+          timestamp=2026-12-27 14:26:33.409 pid=12863 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to clear data state=empty trace=null
+        ApplicationExitInfo #9:
+          timestamp=2026-12-27 14:25:49.282 pid=12378 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to clear data state=empty trace=null
+        ApplicationExitInfo #10:
+          timestamp=2026-12-27 14:24:35.083 pid=12277 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to from pid 12362 state=empty trace=null
+        ApplicationExitInfo #11:
+          timestamp=2026-12-27 14:24:22.598 pid=12170 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to clear data state=empty trace=null
+        ApplicationExitInfo #12:
+          timestamp=2026-12-27 14:24:03.983 pid=11000 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=220MB description=stop com.ling.notes_android due to installPackageLI state=empty trace=null
+        ApplicationExitInfo #13:
+          timestamp=2026-12-27 14:21:01.278 pid=10868 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to from pid 10984 state=empty trace=null
+        ApplicationExitInfo #14:
+          timestamp=2026-12-27 14:20:23.606 pid=10050 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=202MB description=stop com.ling.notes_android due to installPackageLI state=empty trace=null
+        ApplicationExitInfo #15:
+          timestamp=2026-12-27 14:18:16.348 pid=9733 realUid=10220 packageUid=10220 definingUid=10220 user=0
+          process=com.ling.notes_android reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ling.notes_android due to from pid 9810 state=empty trace=null

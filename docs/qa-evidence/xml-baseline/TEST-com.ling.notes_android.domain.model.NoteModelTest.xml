@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.domain.model.NoteModelTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.456Z" hostname="DESKTOP-SN1AAQH" time="0.002">
+  <properties/>
+  <testcase name="theme modes are exactly light and dark" classname="com.ling.notes_android.domain.model.NoteModelTest" time="0.0"/>
+  <testcase name="sync result carries counts timestamps and a reason message" classname="com.ling.notes_android.domain.model.NoteModelTest" time="0.001"/>
+  <testcase name="displayTitle uses the title when present" classname="com.ling.notes_android.domain.model.NoteModelTest" time="0.0"/>
+  <testcase name="login result exposes the default message and the success session" classname="com.ling.notes_android.domain.model.NoteModelTest" time="0.0"/>
+  <testcase name="displayTitle falls back to UNTITLED for blank titles" classname="com.ling.notes_android.domain.model.NoteModelTest" time="0.0"/>
+  <testcase name="note equality covers every field" classname="com.ling.notes_android.domain.model.NoteModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

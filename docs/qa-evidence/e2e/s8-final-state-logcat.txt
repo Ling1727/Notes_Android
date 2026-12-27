@@ -1,0 +1,744 @@
+--------- beginning of system
+12-27 14:38:55.302   651  1631 W ActivityTaskManager: callingPackage for (uid=2000, pid=18661) has no WPC
+--------- beginning of main
+12-27 14:38:55.303   651  1631 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@a966e18 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-27 14:38:55.303   651  1631 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-27 14:38:55.304   651  1631 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-27 14:38:55.304   651  1631 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-27 14:38:55.304   651  1631 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-27 14:38:55.307   514   592 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 14:38:55.307   651  1631 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-27 14:38:55.309   904  1162 I ndroid.systemui: AssetManager2(0x718b46c569f8) locale list changing from [] to [en-US]
+12-27 14:38:55.311   651  1631 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.ling.notes_android/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 14:38:55.313   904  1078 V WindowManagerShell: Transition requested (#66): android.os.BinderProxy@cc9a4be TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=53 effectiveUid=10220 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ling.notes_android/.MainActivity } baseActivity=ComponentInfo{com.ling.notes_android/com.ling.notes_android.MainActivity} topActivity=ComponentInfo{com.ling.notes_android/com.ling.notes_android.MainActivity} origActivity=null realActivity=ComponentInfo{com.ling.notes_android/com.ling.notes_android.MainActivity} numActivities=1 lastActiveTime=2734627 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@b01391f} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 156 - 0, 0) topActivityInfo=ActivityInfo{be6f46c com.ling.notes_android.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(329, 830 - 952, 2110) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1280, 2856) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 66 }
+12-27 14:38:55.313   904  1078 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+12-27 14:38:55.315  1039  1039 W SplitSelectStateCtor: Missing session instanceIds
+12-27 14:38:55.315  1039  1039 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-27 14:38:55.317   651  1311 I AppsFilter: interaction: PackageSetting{f8febb7 com.android.microdroid.empty_payload/10212} -> PackageSetting{37f4453 com.ling.notes_android/10220} BLOCKED
+12-27 14:38:55.317   651  1311 I AppsFilter: interaction: PackageSetting{3b02ff9 com.ling.aflutter001/10218} -> PackageSetting{37f4453 com.ling.notes_android/10220} BLOCKED
+12-27 14:38:55.317   651  1311 I AppsFilter: interaction: PackageSetting{4387b3e com.ling.dart_flutter/10217} -> PackageSetting{37f4453 com.ling.notes_android/10220} BLOCKED
+12-27 14:38:55.317   651  1311 I AppsFilter: interaction: PackageSetting{18d8d9f com.example.androidflutter/10219} -> PackageSetting{37f4453 com.ling.notes_android/10220} BLOCKED
+12-27 14:38:55.318   904  1078 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=603
+12-27 14:38:55.319   651   684 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@a966e18 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-27 14:38:55.323   514   514 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 14:38:55.325   440   440 D Zygote  : Forked child process 18664
+12-27 14:38:55.330   651   691 I ActivityManager: Start proc 18664:com.ling.notes_android/u0a220 for next-top-activity {com.ling.notes_android/com.ling.notes_android.MainActivity}
+12-27 14:38:55.330   651   691 I ActivityManager: ProcessObserver broadcast disabled
+12-27 14:38:55.334   651   856 D BackgroundInstallControlService: Package event received: 0
+12-27 14:38:55.339 18664 18664 I g.notes_android: Late-enabling -Xcheck:jni
+12-27 14:38:55.360   651   684 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:55.369 18664 18664 I g.notes_android: Using CollectorTypeCMC GC.
+12-27 14:38:55.370 18664 18664 W g.notes_android: Unexpected CPU variant for x86: x86_64.
+12-27 14:38:55.370 18664 18664 W g.notes_android: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-27 14:38:55.374   521   535 I adbd    : jdwp connection from 18664
+12-27 14:38:55.386 18664 18664 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-27 14:38:55.400   651   681 V WindowManager: Sent Transition (#66) createdAt=12-27 14:38:55.304 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=53 effectiveUid=10220 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ling.notes_android/.MainActivity } baseActivity=ComponentInfo{com.ling.notes_android/com.ling.notes_android.MainActivity} topActivity=ComponentInfo{com.ling.notes_android/com.ling.notes_android.MainActivity} origActivity=null realActivity=ComponentInfo{com.ling.notes_android/com.ling.notes_android.MainActivity} numActivities=1 lastActiveTime=2734627 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{c48c9f2 Task{3936251 #53 type=standard A=10220:com.ling.notes_android}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 156 - 0, 0) topActivityInfo=ActivityInfo{bb1e843 com.ling.notes_android.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(329, 830 - 952, 2110) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1280, 2856) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 66 }
+12-27 14:38:55.400   651   681 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-27 14:38:55.400   651   681 V WindowManager:     info={id=66 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-27 14:38:55.400   651   681 V WindowManager:         {WCT{RemoteToken{c48c9f2 Task{3936251 #53 type=standard A=10220:com.ling.notes_android}}} m=OPEN f=NONE leash=Surface(name=Task=53)/@0xd86a154 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1},
+12-27 14:38:55.400   651   681 V WindowManager:         {WCT{RemoteToken{5c7cc54 Task{f197583 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x532618d sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1},
+12-27 14:38:55.400   651   681 V WindowManager:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{6fa3132 showWhenLocked=false})/@0xdc99224 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}
+12-27 14:38:55.400   651   681 V WindowManager:     ]}
+12-27 14:38:55.402   904  4982 V WindowManagerShell: onTransitionReady(transaction=2796023720069)
+12-27 14:38:55.406  1039  1039 W InteractionJankMonitor: CUJ cancelled due to timeout, CUJ=LAUNCHER_APP_CLOSE_TO_HOME
+12-27 14:38:55.432   651   856 D BackgroundInstallControlService: Package event received: 0
+12-27 14:38:55.434   904  1078 V WindowManagerShell: onTransitionReady (#66) android.os.BinderProxy@cc9a4be: {id=66 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-27 14:38:55.434   904  1078 V WindowManagerShell:         {m=OPEN f=NONE leash=Surface(name=Task=53)/@0x206b96e sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1},
+12-27 14:38:55.434   904  1078 V WindowManagerShell:         {m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x270a80f sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1},
+12-27 14:38:55.434   904  1078 V WindowManagerShell:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{6fa3132 showWhenLocked=false})/@0x7c6509c sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}
+12-27 14:38:55.434   904  1078 V WindowManagerShell:     ]}
+12-27 14:38:55.435   904  1078 V WindowManagerShell: Playing animation for (#66) android.os.BinderProxy@cc9a4be@0
+12-27 14:38:55.438   904  1078 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-27 14:38:55.438   904  1078 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=66 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=53)/@0x206b96e sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x270a80f sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{6fa3132 showWhenLocked=false})/@0x7c6509c sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}]}
+12-27 14:38:55.438   904  1078 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@73104c3 windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@124a140, appThread = android.app.IApplicationThread$Stub$Proxy@d3a5879, debugName = overlayBackTransition }}
+12-27 14:38:55.438   904  1078 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6104083, appThread = android.app.IApplicationThread$Stub$Proxy@e59200, debugName = LauncherToDream }}
+12-27 14:38:55.438   904  1078 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@3b5a39, appThread = android.app.IApplicationThread$Stub$Proxy@fd8f87e, debugName = QuickstepLaunchHome }}
+12-27 14:38:55.438   904  1078 V WindowManagerShell:  Delegate animation for (#66) to null
+12-27 14:38:55.438   904  1078 V WindowManagerShell: start default transition animation, info = {id=66 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=53)/@0x206b96e sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x270a80f sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{6fa3132 showWhenLocked=false})/@0x7c6509c sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}]}
+12-27 14:38:55.438   904  1078 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@599b62b animAttr=0x13 type=OPEN isEntrance=false
+12-27 14:38:55.439   904  1078 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@835da88 animAttr=0x12 type=OPEN isEntrance=true
+12-27 14:38:55.439   904  1078 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@da11344
+12-27 14:38:55.487   904  1078 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#66) android.os.BinderProxy@cc9a4be@0
+12-27 14:38:55.491   651   681 V WindowManager: Finish Transition (#66): created at 12-27 14:38:55.304 collect-started=0.041ms request-sent=4.753ms started=11.049ms ready=88.608ms sent=94.883ms commit=40.903ms finished=186.082ms
+12-27 14:38:55.495   651   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:55.499  1039  1039 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-27 14:38:55.499   904  1078 V WindowManagerShell: Track 0 became idle
+12-27 14:38:55.500   904  1078 V WindowManagerShell: All active transition animations finished
+12-27 14:38:55.507  1039  1039 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-27 14:38:55.536  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <105:RUNNING:34%[34%]> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:55.536  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:38:55.536  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:38:55.536  8577 16032 I Finsky:background: [215] DS: Received onProgress request_id=105
+12-27 14:38:55.536  8577 16032 I Finsky:background: [215] RM: receive resource status onProgress download_request_id=105, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 9781184/28598574
+12-27 14:38:55.536  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:38:55.537  8577  8672 I Finsky:background: [62] RM: queryStatus resource_request=8972bbf6-a595-45c8-bb0a-69baf885277e request_id=105 pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:55.537  8577  8672 I Finsky:background: [62] DSC: queryDownload(105)
+12-27 14:38:55.537  8577  8672 I Finsky:background: [62] DS: queryDownload(request_id=105)
+12-27 14:38:55.539  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=105, files_to_download=[com.google.android.apps.maps.apk(size:28598574)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=9781184, total_bytes=28598574, retry[count=0, next_retry=n/a])
+12-27 14:38:55.550  8577  8577 I Finsky:background: [2] RF: onProgress request_id=105, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=9781184/28598574 pkg_bytes=12364941/45483549
+12-27 14:38:55.551  8577  8577 I Finsky:background: [2] Updated time lastBroadcast=2026-12-27T14:38:52.018Z current=2026-12-27T14:38:55.551Z
+12-27 14:38:55.551  8577  8577 I Finsky:background: [2] bytesCompleted/bytesTotal/ratio = 14199933 / 45483549 / 0.312199
+12-27 14:38:55.556  8577 16044 I Finsky:background: [216] IV2: onTaskProgress com.google.android.apps.maps[iid:18] [isid:iQD498z1RE613Kqu9-kmzQ] status:RESOURCE_FETCH_PROGRESS, size: 14199933/45483549
+12-27 14:38:55.568 18664 18664 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-27 14:38:55.568 18664 18664 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-27 14:38:55.572  8577  8659 I Finsky:background: [53] IQV2::INQ: Updating cache and notifying installation update. [Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT23M2.928S, attempt=0
+12-27 14:38:55.572  8577  8577 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.maps, isid: iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:55.579  8593  8593 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING]
+12-27 14:38:55.664  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <108:RUNNING:42%[42%]> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:55.664  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:38:55.664  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:38:55.664  8577 16032 I Finsky:background: [215] DS: Received onProgress request_id=108
+12-27 14:38:55.664  8577 16032 I Finsky:background: [215] RM: receive resource status onProgress download_request_id=108, pkg_id=com.google.android.apps.maps artifact_id=config.x86_64 reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 6324176/14809363
+12-27 14:38:55.664  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:38:55.667  8577  8672 I Finsky:background: [62] RM: queryStatus resource_request=f6cd1e07-cfb9-47e2-8376-ada6692edc0b request_id=108 pkg_id=com.google.android.apps.maps artifact_id=config.x86_64 isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:55.667  8577  8672 I Finsky:background: [62] DSC: queryDownload(108)
+12-27 14:38:55.667  8577  8672 I Finsky:background: [62] DS: queryDownload(request_id=108)
+12-27 14:38:55.668  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=108, files_to_download=[config.x86_64(size:14809363)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=6324176, total_bytes=14809363, retry[count=0, next_retry=n/a])
+12-27 14:38:55.669  8577  8577 I Finsky:background: [2] RF: onProgress request_id=108, pkg_id=com.google.android.apps.maps artifact_id=config.x86_64 isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=6324176/14809363 pkg_bytes=14199933/45483549
+12-27 14:38:55.669  8577  8577 I Finsky:background: [2] RF: Preventing total bytes update to listeners
+12-27 14:38:55.854 18664 18664 D nativeloader: Configuring clns-9 for other apk /data/app/~~tCDOBzlpqGzwWkrFQH5mPg==/com.ling.notes_android-kN-F7OOLFLiM9hCoTiNn6Q==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~tCDOBzlpqGzwWkrFQH5mPg==/com.ling.notes_android-kN-F7OOLFLiM9hCoTiNn6Q==/lib/x86_64:/data/app/~~tCDOBzlpqGzwWkrFQH5mPg==/com.ling.notes_android-kN-F7OOLFLiM9hCoTiNn6Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.ling.notes_android
+12-27 14:38:55.861 18664 18664 I g.notes_android: AssetManager2(0x718b46c0d618) locale list changing from [] to [en-US]
+12-27 14:38:55.867 18664 18664 V GraphicsEnvironment: Currently set values for:
+12-27 14:38:55.867 18664 18664 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-27 14:38:55.867 18664 18664 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-27 14:38:55.867 18664 18664 V GraphicsEnvironment: com.ling.notes_android is not listed in per-application setting
+12-27 14:38:55.867 18664 18664 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-27 14:38:55.867 18664 18664 V GraphicsEnvironment: com.ling.notes_android is not listed in ANGLE allowlist or settings, returning default
+12-27 14:38:55.867 18664 18664 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-27 14:38:55.889  1281 11905 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-27 14:38:55.888   521   521 W adbd    : type=1400 audit(0.0:114): avc:  denied  { getattr } for  path="/sys/fs/cgroup/apps/uid_10220/pid_18664/cgroup.freeze" dev="cgroup2" ino=10499 scontext=u:r:adbd:s0 tcontext=u:object_r:cgroup_v2:s0 tclass=file permissive=0
+12-27 14:38:55.902  1281 17916 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-27 14:38:55.938 18664 18664 I MMKV    : Enable checkProcessMode()
+12-27 14:38:55.943 18664 18664 D nativeloader: Load /data/app/~~tCDOBzlpqGzwWkrFQH5mPg==/com.ling.notes_android-kN-F7OOLFLiM9hCoTiNn6Q==/base.apk!/lib/x86_64/libmmkv.so using class loader ns clns-9 (caller=/data/app/~~tCDOBzlpqGzwWkrFQH5mPg==/com.ling.notes_android-kN-F7OOLFLiM9hCoTiNn6Q==/base.apk!classes14.dex): ok
+12-27 14:38:55.944 18664 18664 I MMKV    : current API level = 36, libc++_shared=0
+12-27 14:38:55.944 18664 18664 I MMKV    : <MMKV.cpp:167::initialize> version v1.3.4, page size 4096, arch x86_64
+12-27 14:38:55.944 18664 18664 I MMKV    : <MMKV.cpp:226::initializeMMKV> root dir: /data/user/0/com.ling.notes_android/files/mmkv
+12-27 14:38:55.945 18664 18664 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x59], /data/user/0/com.ling.notes_android/files/mmkv/mmkv.default
+12-27 14:38:55.945 18664 18664 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x718d750b6000], oldPtr [0x0], [/data/user/0/com.ling.notes_android/files/mmkv/mmkv.default]
+12-27 14:38:55.945 18664 18664 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5c], /data/user/0/com.ling.notes_android/files/mmkv/mmkv.default.crc
+12-27 14:38:55.945 18664 18664 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x718d750b5000], oldPtr [0x0], [/data/user/0/com.ling.notes_android/files/mmkv/mmkv.default.crc]
+12-27 14:38:55.946 18664 18664 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [mmkv.default] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
+12-27 14:38:55.946 18664 18664 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [mmkv.default] with 0 key-values
+12-27 14:38:56.088 18664 18664 I g.notes_android: hiddenapi: Accessing hidden method Ljava/lang/invoke/MethodHandles$Lookup;-><init>(Ljava/lang/Class;I)V (runtime_flags=0, domain=core-platform, api=unsupported) from Lretrofit2/Platform; (domain=app) using reflection: allowed
+12-27 14:38:56.117   651  1311 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-27 14:38:56.123   651   856 D BackgroundInstallControlService: Package event received: 0
+12-27 14:38:56.123   651   856 D BackgroundInstallControlService: Package event received: 0
+12-27 14:38:56.132 18664 18664 I g.notes_android: AssetManager2(0x718b46c14cd8) locale list changing from [] to [en-US]
+12-27 14:38:56.134 18664 18680 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-27 14:38:56.173 18664 18664 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-27 14:38:56.178 18664 18680 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-27 14:38:56.179 18664 18680 I EGL_emulation: Opening libGLESv2_emulation.so
+12-27 14:38:56.183 18664 18664 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-27 14:38:56.184 18664 18680 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 14:38:56.251 18664 18664 W HWUI    : Unknown dataspace 0
+12-27 14:38:56.284   651  1311 D CoreBackPreview: Window{c062b4c u0 com.ling.notes_android/com.ling.notes_android.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@68790aa, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-27 14:38:56.370  1020  1306 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-27 14:38:56.504   651   800 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:56.523   651   800 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:56.524   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:56.524   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:56.524   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:56.531   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:56.534   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:56.535   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:56.686 18664 18664 I g.notes_android: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app) using reflection: allowed
+12-27 14:38:56.720 18664 18669 I g.notes_android: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-27 14:38:56.734 18664 18685 I MMKV    : <MMKV_IO.cpp:516::writeActualSize> [mmkv.default] increase sequence to 1, crc 1285129681, actualSize 4
+12-27 14:38:56.892   651  1497 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-27 14:38:57.136   651   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:57.152   651   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: Sync failed [CONTEXT service_id=51 ]
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: fmae: 29504: Network error
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at fmfx.K(:com.google.android.gms@263234038@26.32.34 (260800-968093310):338)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at fmfx.p(:com.google.android.gms@263234038@26.32.34 (260800-968093310):125)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at fmfx.A(:com.google.android.gms@263234038@26.32.34 (260800-968093310):10)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at fmfx.o(:com.google.android.gms@263234038@26.32.34 (260800-968093310):11)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.c(:com.google.android.gms@263234038@26.32.34 (260800-968093310):268)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.a(:com.google.android.gms@263234038@26.32.34 (260800-968093310):166)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at dhuf.call(:com.google.android.gms@263234038@26.32.34 (260800-968093310):36)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at bnlm.d(:com.google.android.gms@263234038@26.32.34 (260800-968093310):50)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at bnlm.c(:com.google.android.gms@263234038@26.32.34 (260800-968093310):6)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at bnlm.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):33)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at bnrm.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):8)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at java.lang.Thread.run(Thread.java:1119)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: Caused by: java.io.IOException: request causes GmsNetworkException without UrlResponseInfo at execution
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at fmgp.a(:com.google.android.gms@263234038@26.32.34 (260800-968093310):443)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at fmfx.K(:com.google.android.gms@263234038@26.32.34 (260800-968093310):15)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	... 14 more
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: Caused by: dhmh: Failed to process request
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at dhmp.a(:com.google.android.gms@263234038@26.32.34 (260800-968093310):23)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at dhqj.b(:com.google.android.gms@263234038@26.32.34 (260800-968093310):15)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at dhra.onFailed(:com.google.android.gms@263234038@26.32.34 (260800-968093310):15)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at m1.lm.onFailed(:com.google.android.gms.dynamite_cronetdynamite@263234038@26.32.34 (260800-0):3)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at m1.ki.run(:com.google.android.gms.dynamite_cronetdynamite@263234038@26.32.34 (260800-0):16)
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	... 7 more
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: Caused by: m1.kv: Exception in CronetUrlRequest: net::ERR_CONNECTION_CLOSED, ErrorCode=5, InternalErrorCode=-100, Retryable=true
+12-27 14:38:57.451  1281 18074 W HeterodyneSyncer: 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@263234038@26.32.34 (260800-0):74)
+12-27 14:38:57.461  1281 18074 I HeterodyneSyncer: (REDACTED) Sync completed. fetchReason: %s, fetchPackageName: %s, syncErrorType: %s, individual sync errors: %s.
+12-27 14:38:57.471  1281 18074 I HeterodyneSyncer: (REDACTED) Finished notifying packages after sync. syncLatency: %d
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: Sync task failure [CONTEXT service_id=51 ]
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: fmae: 29504: Network error
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at fmfx.K(:com.google.android.gms@263234038@26.32.34 (260800-968093310):338)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at fmfx.p(:com.google.android.gms@263234038@26.32.34 (260800-968093310):125)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at fmfx.A(:com.google.android.gms@263234038@26.32.34 (260800-968093310):10)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at fmfx.o(:com.google.android.gms@263234038@26.32.34 (260800-968093310):11)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.c(:com.google.android.gms@263234038@26.32.34 (260800-968093310):268)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.a(:com.google.android.gms@263234038@26.32.34 (260800-968093310):166)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at dhuf.call(:com.google.android.gms@263234038@26.32.34 (260800-968093310):36)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at bnlm.d(:com.google.android.gms@263234038@26.32.34 (260800-968093310):50)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at bnlm.c(:com.google.android.gms@263234038@26.32.34 (260800-968093310):6)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at bnlm.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):33)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at bnrm.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):8)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at java.lang.Thread.run(Thread.java:1119)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: Caused by: java.io.IOException: request causes GmsNetworkException without UrlResponseInfo at execution
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at fmgp.a(:com.google.android.gms@263234038@26.32.34 (260800-968093310):443)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at fmfx.K(:com.google.android.gms@263234038@26.32.34 (260800-968093310):15)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	... 14 more
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: Caused by: dhmh: Failed to process request
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at dhmp.a(:com.google.android.gms@263234038@26.32.34 (260800-968093310):23)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at dhqj.b(:com.google.android.gms@263234038@26.32.34 (260800-968093310):15)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at dhra.onFailed(:com.google.android.gms@263234038@26.32.34 (260800-968093310):15)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at m1.lm.onFailed(:com.google.android.gms.dynamite_cronetdynamite@263234038@26.32.34 (260800-0):3)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at m1.ki.run(:com.google.android.gms.dynamite_cronetdynamite@263234038@26.32.34 (260800-0):16)
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	... 7 more
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: Caused by: m1.kv: Exception in CronetUrlRequest: net::ERR_CONNECTION_CLOSED, ErrorCode=5, InternalErrorCode=-100, Retryable=true
+12-27 14:38:57.471  1281 18074 E HetSyncTaskChimeraSvc: 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@263234038@26.32.34 (260800-0):74)
+12-27 14:38:57.490  1281 17916 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-27 14:38:57.683  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <105:RUNNING:37%[37%]> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:57.683  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:38:57.683  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:38:57.683  8577 16032 I Finsky:background: [215] DS: Received onProgress request_id=105
+12-27 14:38:57.683  8577 16032 I Finsky:background: [215] RM: receive resource status onProgress download_request_id=105, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 10649520/28598574
+12-27 14:38:57.683  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:38:57.687  8577  8664 I Finsky:background: [55] RM: queryStatus resource_request=8972bbf6-a595-45c8-bb0a-69baf885277e request_id=105 pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:57.687  8577  8664 I Finsky:background: [55] DSC: queryDownload(105)
+12-27 14:38:57.687  8577  8664 I Finsky:background: [55] DS: queryDownload(request_id=105)
+12-27 14:38:57.688  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=105, files_to_download=[com.google.android.apps.maps.apk(size:28598574)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=10649520, total_bytes=28598574, retry[count=0, next_retry=n/a])
+12-27 14:38:57.688  8577  8577 I Finsky:background: [2] RF: onProgress request_id=105, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=10649520/28598574 pkg_bytes=16313453/45483549
+12-27 14:38:57.688  8577  8577 I Finsky:background: [2] Updated time lastBroadcast=2026-12-27T14:38:55.551Z current=2026-12-27T14:38:57.688Z
+12-27 14:38:57.688  8577  8577 I Finsky:background: [2] bytesCompleted/bytesTotal/ratio = 17181789 / 45483549 / 0.377758
+12-27 14:38:57.694 18664 18674 I HWUI    : Davey! duration=1403ms; Flags=1, FrameTimelineVsyncId=91042, IntendedVsync=2735590700578, Vsync=2735590700578, InputEventId=0, HandleInputStart=2735593198900, AnimationStart=2735593214800, PerformTraversalsStart=2735593238700, DrawStart=2736563934800, FrameDeadline=2735607367244, FrameStartTime=2735593188300, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2736609580300, SyncStart=2736609835100, IssueDrawCommandsStart=2736610142300, SwapBuffers=2736921653500, FrameCompleted=2736994004300, DequeueBufferDuration=79800, QueueBufferDuration=1282500, GpuCompleted=2736993342400, SwapBuffersCompleted=2736994004300, DisplayPresentTime=-7202566410482794366, CommandSubmissionCompleted=2736921653500, 
+12-27 14:38:57.702 18664 18664 I Choreographer: Skipped 78 frames!  The application may be doing too much work on its main thread.
+12-27 14:38:57.705  8577 16044 I Finsky:background: [216] IV2: onTaskProgress com.google.android.apps.maps[iid:18] [isid:iQD498z1RE613Kqu9-kmzQ] status:RESOURCE_FETCH_PROGRESS, size: 17181789/45483549
+12-27 14:38:57.707   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:57.707   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:57.707   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:57.707   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:57.707   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:57.712   651   681 I ActivityTaskManager: Displayed com.ling.notes_android/.MainActivity for user 0: +2s403ms
+12-27 14:38:57.733  8577  8659 I Finsky:background: [53] IQV2::INQ: Updating cache and notifying installation update. [Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT23M5.089S, attempt=0
+12-27 14:38:57.736  8577  8577 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.maps, isid: iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:57.738  8593  8593 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING]
+12-27 14:38:57.771  1039  1039 D BaseDepthController: setSurface:
+12-27 14:38:57.771  1039  1039 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-27 14:38:57.771  1039  1039 D BaseDepthController: 	mBaseSurface: null
+12-27 14:38:57.771  1039  1039 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-27 14:38:57.771  1039  1039 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-27 14:38:57.771  1039  1039 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+12-27 14:38:57.771  1039  1039 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+12-27 14:38:57.771  1039  1039 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+12-27 14:38:57.772  1039  1039 D StatsLog: LAUNCHER_ONSTOP
+12-27 14:38:57.772  1039  1039 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-27 14:38:57.779 18664 18674 I HWUI    : Davey! duration=1383ms; Flags=0, FrameTimelineVsyncId=91065, IntendedVsync=2735707367240, Vsync=2737007367188, InputEventId=0, HandleInputStart=2737021051200, AnimationStart=2737021067500, PerformTraversalsStart=2737036180300, DrawStart=2737036357100, FrameDeadline=2737024033854, FrameStartTime=2737020588100, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2737044407800, SyncStart=2737044592300, IssueDrawCommandsStart=2737046368600, SwapBuffers=2737047073400, FrameCompleted=2737091531800, DequeueBufferDuration=20300, QueueBufferDuration=162100, GpuCompleted=2737091531800, SwapBuffersCompleted=2737067297800, DisplayPresentTime=6937374160299503200, CommandSubmissionCompleted=2737047073400, 
+12-27 14:38:57.791   651   767 I ImeTracker: com.ling.notes_android:1b704257: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 14:38:57.824 18664 18664 D InsetsController: hide(ime(), fromIme=false)
+12-27 14:38:57.824 18664 18664 I ImeTracker: com.ling.notes_android:1b704257: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 14:38:57.825   651   856 D BackgroundInstallControlService: Package event received: 0
+12-27 14:38:57.826  1361  1361 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+12-27 14:38:57.833  1361  1361 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-27 14:38:57.835  1361  1361 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.ling.notes_android, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-27 14:38:57.836  1281  2092 I FontLog : (REDACTED) Received query %s, URI %s
+12-27 14:38:57.836  1281  2092 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-27 14:38:57.839  1281  2092 I FontLog : (REDACTED) Fetch %s end status %s
+12-27 14:38:57.840  1361  1361 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-27 14:38:57.844  1281  2092 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-27 14:38:57.845   651   979 W PackageConfigPersister: App-specific configuration not found for packageName: com.ling.notes_android and userId: 0
+12-27 14:38:57.847   651  2253 I ImeTracker: system_server:bb81dfa9: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-27 14:38:57.847   651   684 I ImeTracker: system_server:bb81dfa9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 14:38:57.857  1281  2092 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-27 14:38:58.186   651   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:58.587   651   809 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-27 14:38:58.587   651   809 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-27 14:38:58.587   651   809 D InetDiagMessage: Destroyed live tcp sockets for uids={10150} in 1ms
+12-27 14:38:58.589   651   809 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-27 14:38:58.589   651   809 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-27 14:38:58.589   651   809 D InetDiagMessage: Destroyed live tcp sockets for uids={20150} in 1ms
+12-27 14:38:58.662   651   800 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:58.685   651   800 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:38:58.955  1409  1797 W MediaProvider: Ignoring param:deletedata post U for external apps
+12-27 14:38:58.957  1409  1797 I MediaProvider: Deleted 0 0 0 0 0 0 1 items on external_primary due to com.android.shell
+12-27 14:38:59.037 18696 18696 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 14:38:59.042 18696 18696 I AndroidRuntime: Using default boot image
+12-27 14:38:59.042 18696 18696 I AndroidRuntime: Leaving lock profiling enabled
+12-27 14:38:59.044 18696 18696 I app_process: Using CollectorTypeCMC GC.
+12-27 14:38:59.058  8577  8580 W ding:background: Missing inline cache for java.lang.Object onc.a(java.lang.Object)
+12-27 14:38:59.061  8577  8580 W ding:background: Missing inline cache for java.lang.Object onc.a(java.lang.Object)
+12-27 14:38:59.066  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <106:RUNNING:0%[0%]> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.068  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:38:59.068  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:38:59.068  8577 16032 I Finsky:background: [215] DS: Received onProgress request_id=106
+12-27 14:38:59.068  8577 16032 I Finsky:background: [215] RM: receive resource status onProgress download_request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 0/657924
+12-27 14:38:59.068  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:38:59.069  8577  8672 I Finsky:background: [62] RM: queryStatus resource_request=f0c458bc-0207-42c9-bef6-e416ce3a340c request_id=106 pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.069  8577  8672 I Finsky:background: [62] DSC: queryDownload(106)
+12-27 14:38:59.069  8577  8672 I Finsky:background: [62] DS: queryDownload(request_id=106)
+12-27 14:38:59.069  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=106, files_to_download=[com.google.android.apps.maps.dm(size:657924)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=0, total_bytes=657924, retry[count=0, next_retry=n/a])
+12-27 14:38:59.070  8577  8577 I Finsky:background: [2] RF: onProgress request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=0/657924 pkg_bytes=17181789/45483549
+12-27 14:38:59.070  8577  8577 I Finsky:background: [2] RF: Preventing total bytes update to listeners
+12-27 14:38:59.100  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <106:RUNNING:2%[2%]> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.101  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:38:59.101  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:38:59.101  8577 16032 I Finsky:background: [215] DS: Received onProgress request_id=106
+12-27 14:38:59.101  8577 16032 I Finsky:background: [215] RM: receive resource status onProgress download_request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 16384/657924
+12-27 14:38:59.101  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:38:59.102  8577  8672 I Finsky:background: [62] RM: queryStatus resource_request=f0c458bc-0207-42c9-bef6-e416ce3a340c request_id=106 pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.102  8577  8672 I Finsky:background: [62] DSC: queryDownload(106)
+12-27 14:38:59.102  8577  8672 I Finsky:background: [62] DS: queryDownload(request_id=106)
+12-27 14:38:59.103  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=106, files_to_download=[com.google.android.apps.maps.dm(size:657924)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=16384, total_bytes=657924, retry[count=0, next_retry=n/a])
+12-27 14:38:59.105  8577  8577 I Finsky:background: [2] RF: onProgress request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=16384/657924 pkg_bytes=17181789/45483549
+12-27 14:38:59.106  8577  8577 I Finsky:background: [2] RF: Preventing total bytes update to listeners
+12-27 14:38:59.133 18696 18696 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-27 14:38:59.141 18696 18696 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-27 14:38:59.141 18696 18696 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-27 14:38:59.141 18696 18696 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-27 14:38:59.142 18696 18696 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-27 14:38:59.142 18696 18696 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-27 14:38:59.143 18696 18696 W app_process: Unexpected CPU variant for x86: x86_64.
+12-27 14:38:59.143 18696 18696 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-27 14:38:59.144 18696 18696 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-27 14:38:59.145 18696 18696 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*895143020]#PCL[/system/framework/android.test.base.jar*2789897741]} | PCL[/system/framework/android.test.runner.jar*895143020])
+12-27 14:38:59.157 18696 18696 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-27 14:38:59.157 18696 18696 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 14:38:59.159 18696 18696 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-27 14:38:59.159 18696 18696 I AconfigPackage: com.google.android.settings.simplemode.flags is mapped to system_ext
+12-27 14:38:59.159 18696 18696 I AconfigPackage: com.google.android.systemui is mapped to system_ext
+12-27 14:38:59.159 18696 18696 I AconfigPackage: com.google.android.apps.nexuslauncher is mapped to system_ext
+12-27 14:38:59.159 18696 18696 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-27 14:38:59.159 18696 18696 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.google.android.settings.flags is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.google.android.haptics.flags is mapped to system_ext
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.app.admin.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.database.sqlite is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.media.performance.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.companion is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.service.controls.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.text.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.intentresolver is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.server.dreams is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.hardware.input is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.sdk is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.input.flags is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: android.tracing is mapped to system
+12-27 14:38:59.160 18696 18696 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app.job is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.content.res is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.net.platform.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.server.app is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.speech.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.stats is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.car.feature is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.adpf is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.location.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app.assist.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.net is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.internal.jank is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.providers.settings is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.multiuser is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.media.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.shell.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.hardware.radio is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.google.wear.services.infra.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: suspend_service.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.media.midi is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.service.notification is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app.jank is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app.wearable is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.media.audio is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.service.chooser is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.compat is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.alarm is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.apex.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app.usage is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.utils is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.chre.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.content.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.media.codec is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.internal.os is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.app is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.security.keystore2 is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.hardware.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.policy is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.egg.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.security is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.service.autofill is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.view.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.systemui is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-27 14:38:59.161 18696 18696 I AconfigPackage: android.widget.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.nfc is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.permission.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.service.voice.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.content.pm is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.os is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.service.dreams is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.provider is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.job is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.webkit is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.credentials.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.notification is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.appwidget.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.window.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.adaptiveauth is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.media.tv.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.os.vibrator is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.usage is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.server is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.wm.shell is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.view.inputmethod is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.backup is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.view.accessibility is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.google.wear.sdk is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: android.media.audio is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.server.am is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.media.playback.flags is mapped to system
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-27 14:38:59.162 18696 18696 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.google.android.input.twoshay.flags is mapped to vendor
+12-27 14:38:59.163 18696 18696 I AconfigPackage: libgooglecamerahal.flags is mapped to vendor
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-27 14:38:59.163 18696 18696 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-27 14:38:59.163 18696 18696 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-27 14:38:59.164 18696 18696 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-27 14:38:59.164 18696 18696 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-27 14:38:59.164 18696 18696 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-27 14:38:59.164 18696 18696 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-27 14:38:59.164 18696 18696 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-27 14:38:59.164 18696 18696 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-27 14:38:59.165 18696 18696 D UiAutomationConnection: Created on user UserHandle{0}
+12-27 14:38:59.165 18696 18696 I UiAutomation: Initialized for user 0 on display 0
+12-27 14:38:59.165 18696 18696 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-27 14:38:59.166   651  2253 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-27 14:38:59.166   651  2253 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-27 14:38:59.166   651  2253 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-27 14:38:59.167  1420  3480 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-27 14:38:59.167  1420  1751 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-27 14:38:59.168  1420  1751 I AiAiEcho: EchoTargets: 
+12-27 14:38:59.168  1420  1751 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 14:38:59.168  1420  1751 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-27 14:38:59.168  1420  1751 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-27 14:38:59.168  1420  1751 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-27 14:38:59.168  1420  1751 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-27 14:38:59.168  1420  1751 I AiAiEcho: EchoTargets: 
+12-27 14:38:59.168  1420  1751 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 14:38:59.168  1420  1751 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-27 14:38:59.168  1420  1751 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-27 14:38:59.169   651  2253 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-27 14:38:59.169  1039  1039 D SsBaseTemplateCard: No text view can be set up
+12-27 14:38:59.169  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:38:59.169  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:38:59.169  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:38:59.169  1420  1751 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-27 14:38:59.169  1039  1039 I SsBaseTemplateCard: Secondary card pane is null
+12-27 14:38:59.169   904   904 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-27 14:38:59.171   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.171   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.171   651   979 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-27 14:38:59.172   651   979 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-27 14:38:59.172   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.172   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.172   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.172   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.173  1420  3480 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-27 14:38:59.173  1420  1751 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-27 14:38:59.173  1420  1751 I AiAiEcho: EchoTargets: 
+12-27 14:38:59.173  1420  1751 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 14:38:59.173  1420  1751 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-27 14:38:59.174  1420  1751 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-27 14:38:59.174  1420  1751 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-27 14:38:59.174  1420  1751 I AiAiEcho: EchoTargets: 
+12-27 14:38:59.174  1420  1751 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 14:38:59.174  1420  1751 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-27 14:38:59.174  1420  1751 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-27 14:38:59.174  1420  1751 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-27 14:38:59.175  1420  1751 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-27 14:38:59.176  1039  1039 D SsBaseTemplateCard: No text view can be set up
+12-27 14:38:59.177   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.177   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.177   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.177   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.177  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:38:59.177  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:38:59.177  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:38:59.177  1039  1039 I SsBaseTemplateCard: Secondary card pane is null
+12-27 14:38:59.182   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.182   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.183   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.183   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.183   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.183   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.183   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.183   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.185  1179  1266 D AccessibilitySourceService: enabled a11y services count 0
+12-27 14:38:59.185  1179  1266 D AccessibilitySourceService: a11y source sending 0 issue to sc
+12-27 14:38:59.185   651  1635 D SafetySourceDataValidat: No cert check requested for package com.google.android.permissioncontroller
+12-27 14:38:59.186   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.186   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:38:59.187   651   651 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-27 14:38:59.190   904   904 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-27 14:38:59.553  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <106:RUNNING:100%[100%]> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.553  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:38:59.553  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:38:59.553  8577 16032 I Finsky:background: [215] DS: Received onProgress request_id=106
+12-27 14:38:59.553  8577 16032 I Finsky:background: [215] RM: receive resource status onProgress download_request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 657924/657924
+12-27 14:38:59.553  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:38:59.556  8577  8672 I Finsky:background: [62] RM: queryStatus resource_request=f0c458bc-0207-42c9-bef6-e416ce3a340c request_id=106 pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.556  8577  8672 I Finsky:background: [62] DSC: queryDownload(106)
+12-27 14:38:59.558  8577  8664 I Finsky:background: [55] DS: queryDownload(request_id=106)
+12-27 14:38:59.558  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=106, files_to_download=[com.google.android.apps.maps.dm(size:657924)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=succeeded, bytes_downloaded=657924, total_bytes=657924, retry[count=0, next_retry=n/a])
+12-27 14:38:59.559  8577  8577 I Finsky:background: [2] RF: onProgress request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=657924/657924 pkg_bytes=17198173/45483549
+12-27 14:38:59.559  8577  8577 I Finsky:background: [2] RF: Preventing total bytes update to listeners
+12-27 14:38:59.563  8577 16032 I Finsky:background: [215] DS: Decremented runningDownloadsCount to: 3
+12-27 14:38:59.563  8577 16032 I Finsky:background: [215] DS: Current runningDownloadsCount: 3, queuedCount: 0
+12-27 14:38:59.564  2450 16003 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f995/lottie.json
+12-27 14:38:59.564  2450 16003 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f995/lottie.json)
+12-27 14:38:59.565  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <106:SUCCEEDED> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.565  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:38:59.567  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:38:59.568  8577 16032 I Finsky:background: [215] RM: receive resource status onSuccess download_request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_SUCCEEDED, legacy_status_code=200, size: 657924/657924
+12-27 14:38:59.568  8577  8664 I Finsky:background: [55] RM: queryStatus resource_request=f0c458bc-0207-42c9-bef6-e416ce3a340c request_id=106 pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.568  8577  8664 I Finsky:background: [55] DSC: queryDownload(106)
+12-27 14:38:59.569  8577  8672 I Finsky:background: [62] DS: queryDownload(request_id=106)
+12-27 14:38:59.569  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:38:59.571  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=106, files_to_download=[com.google.android.apps.maps.dm(size:657924)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=succeeded, bytes_downloaded=657924, total_bytes=657924, retry[count=0, next_retry=n/a])
+12-27 14:38:59.571  8577  8577 I Finsky:background: [2] RF: onResourceSuccess request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=657924/657924 pkg_bytes=17839713/45483549
+12-27 14:38:59.571  8577  8577 I Finsky:background: [2] bytesCompleted/bytesTotal/ratio = 17839713 / 45483549 / 0.392223
+12-27 14:38:59.571  8577  8577 I Finsky:background: [2] RF: onSuccess request_id=106, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=657924/657924 pkg_bytes=17839713/45483549
+12-27 14:38:59.573  2450 16067 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f422/lottie.json
+12-27 14:38:59.573  2450 16067 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f422/lottie.json)
+12-27 14:38:59.575  8577  8665 I Finsky:background: [56] RF: starting postprocessing for com.google.android.apps.maps.dm
+12-27 14:38:59.576  8577  8665 I Finsky:background: [56] RF::PP-Decompress: starting to decompress for com.google.android.apps.maps[iid:18] [isid:iQD498z1RE613Kqu9-kmzQ] [tid: 1000000018].
+12-27 14:38:59.576  8577  8665 I Finsky:background: [56] RF::PP-Copy: starting to copy for com.google.android.apps.maps[iid:18] [isid:iQD498z1RE613Kqu9-kmzQ] [tid: 1000000018]
+12-27 14:38:59.581  8577 16044 I Finsky:background: [216] IV2: onTaskProgress com.google.android.apps.maps[iid:18] [isid:iQD498z1RE613Kqu9-kmzQ] status:RESOURCE_FETCH_PROGRESS, size: 17839713/45483549
+12-27 14:38:59.582  8577 16084 I Finsky:background: [223] RF::PP-Copy: Starting copy of com.google.android.apps.maps.dm
+12-27 14:38:59.583  8577 16084 I Finsky:background: [223] RF::PP-Copy: OutputStream opened for com.google.android.apps.maps.dm
+12-27 14:38:59.583  8577 16084 I Finsky:background: [223] RF::PP-Copy: Start copying from input stream for com.google.android.apps.maps.dm
+12-27 14:38:59.585  8577 18615 I Finsky:background: [263] DU: Stored data usage stats for package com.google.android.apps.maps; completed bytes: 657924.
+12-27 14:38:59.586  8577 16044 I Finsky:background: [216] IV2: onTaskProgress com.google.android.apps.maps[iid:18] [isid:iQD498z1RE613Kqu9-kmzQ] status:RESOURCE_FETCH_PROGRESS, size: 17839713/45483549
+12-27 14:38:59.595  8577  8659 I Finsky:background: [53] IQV2::INQ: Updating cache and notifying installation update. [Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT23M6.951S, attempt=0
+12-27 14:38:59.597  8577  8577 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.maps, isid: iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.603  8577 16084 I Finsky:background: [223] RF::PP-Copy: Finished copying from input stream for com.google.android.apps.maps.dm
+12-27 14:38:59.604  8577  8671 I Finsky:background: [61] IQV2::INQ: Updating cache and notifying installation update. [Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT23M6.96S, attempt=0
+12-27 14:38:59.604  8577  8577 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.maps, isid: iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.610  8593  8593 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING]
+12-27 14:38:59.610  8593  8593 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING]
+12-27 14:38:59.611  8577  8665 I Finsky:background: [56] RF::PP-Verify: starting to verify for com.google.android.apps.maps[iid:18] [isid:iQD498z1RE613Kqu9-kmzQ] [tid: 1000000018].
+12-27 14:38:59.620  8577  8672 I Finsky:background: [62] RF::TC: Deleting temp copy: com.google.android.apps.maps.dm
+12-27 14:38:59.620  8577  8664 I Finsky:background: [55] RM: remove resources for request f0c458bc-0207-42c9-bef6-e416ce3a340c
+12-27 14:38:59.620  8577  8664 I Finsky:background: [55] RM: remove resource_request=f0c458bc-0207-42c9-bef6-e416ce3a340c request_id=106 pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.dm isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.620  8577  8664 I Finsky:background: [55] DSC: remove(106)
+12-27 14:38:59.620  8577  8664 I Finsky:background: [55] DS: remove(request_id=106)
+12-27 14:38:59.628  8577 16032 I Finsky:background: [215] DS: DS: onRemove(request_id=106, files_to_download=[com.google.android.apps.maps.dm(size:657924)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=succeeded, bytes_downloaded=657924, total_bytes=657924, retry[count=0, next_retry=n/a])
+12-27 14:38:59.749  8577 17200 I Finsky:background: [238] CronetDownloader: onRedirectReceived
+12-27 14:38:59.778  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <105:RUNNING:45%[45%]> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.778  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:38:59.778  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:38:59.778  8577 16032 I Finsky:background: [215] DS: Received onProgress request_id=105
+12-27 14:38:59.778  8577 16032 I Finsky:background: [215] RM: receive resource status onProgress download_request_id=105, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 12992416/28598574
+12-27 14:38:59.778  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:38:59.784  8577  8672 I Finsky:background: [62] RM: queryStatus resource_request=8972bbf6-a595-45c8-bb0a-69baf885277e request_id=105 pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.784  8577  8672 I Finsky:background: [62] DSC: queryDownload(105)
+12-27 14:38:59.788  8577  8672 I Finsky:background: [62] DS: queryDownload(request_id=105)
+12-27 14:38:59.792  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=105, files_to_download=[com.google.android.apps.maps.apk(size:28598574)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=12992416, total_bytes=28598574, retry[count=0, next_retry=n/a])
+12-27 14:38:59.793  8577  8577 I Finsky:background: [2] RF: onProgress request_id=105, pkg_id=com.google.android.apps.maps artifact_id=com.google.android.apps.maps.apk isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=12992416/28598574 pkg_bytes=17839713/45483549
+12-27 14:38:59.793  8577  8577 I Finsky:background: [2] Updated time lastBroadcast=2026-12-27T14:38:57.688Z current=2026-12-27T14:38:59.793Z
+12-27 14:38:59.793  8577  8577 I Finsky:background: [2] bytesCompleted/bytesTotal/ratio = 20182609 / 45483549 / 0.443734
+12-27 14:38:59.800  8577 16044 I Finsky:background: [216] IV2: onTaskProgress com.google.android.apps.maps[iid:18] [isid:iQD498z1RE613Kqu9-kmzQ] status:RESOURCE_FETCH_PROGRESS, size: 20182609/45483549
+12-27 14:38:59.816  8577  8671 I Finsky:background: [61] IQV2::INQ: Updating cache and notifying installation update. [Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT23M7.172S, attempt=0
+12-27 14:38:59.816  8577  8577 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.maps, isid: iQD498z1RE613Kqu9-kmzQ
+12-27 14:38:59.820  8593  8593 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.apps.maps, isid:iQD498z1RE613Kqu9-kmzQ] state:DOWNLOADING]
+12-27 14:39:00.115  8577 16032 I Finsky:background: [215] DSC::L: Update all listeners for download <108:RUNNING:56%[56%]> in group com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ
+12-27 14:39:00.121  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::vnc@4611bd for download
+12-27 14:39:00.121  8577 16032 I Finsky:background: [215] DSC::L: Updating listener DownloadServiceManagerListener::avkg@2ed02ac for download
+12-27 14:39:00.121  8577 16032 I Finsky:background: [215] DS: Received onProgress request_id=108
+12-27 14:39:00.121  8577 16032 I Finsky:background: [215] RM: receive resource status onProgress download_request_id=108, pkg_id=com.google.android.apps.maps artifact_id=config.x86_64 reason=auto_update isid=iQD498z1RE613Kqu9-kmzQ, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 8355792/14809363
+12-27 14:39:00.122  8577  8664 I Finsky:background: [55] RM: queryStatus resource_request=f6cd1e07-cfb9-47e2-8376-ada6692edc0b request_id=108 pkg_id=com.google.android.apps.maps artifact_id=config.x86_64 isid=iQD498z1RE613Kqu9-kmzQ
+12-27 14:39:00.122  8577  8664 I Finsky:background: [55] DSC: queryDownload(108)
+12-27 14:39:00.122  8577 16032 I Finsky:background: [215] DSC::L: Updating listener yng@c6b53b2 for download
+12-27 14:39:00.123  8577  8672 I Finsky:background: [62] DS: queryDownload(request_id=108)
+12-27 14:39:00.124  8577 16032 I Finsky:background: [215] DS: DS: onQueryDownload(request_id=108, files_to_download=[config.x86_64(size:14809363)], context[group_id=com.google.android.apps.maps:iQD498z1RE613Kqu9-kmzQ], display_data[invisible=true, title=Google Maps], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=8355792, total_bytes=14809363, retry[count=0, next_retry=n/a])
+12-27 14:39:00.124  8577  8577 I Finsky:background: [2] RF: onProgress request_id=108, pkg_id=com.google.android.apps.maps artifact_id=config.x86_64 isid=iQD498z1RE613Kqu9-kmzQ artifact_bytes=8355792/14809363 pkg_bytes=20182609/45483549
+12-27 14:39:00.124  8577  8577 I Finsky:background: [2] RF: Preventing total bytes update to listeners
+12-27 14:39:00.198  1409  1797 W MediaProvider: isAppCloneUserPair for user 0: false
+12-27 14:39:00.202 18664 18664 E g.notes_android: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSelection()Landroid/view/accessibility/AccessibilityNodeInfo$Selection; (runtime_flags=0, domain=platform, api=blocked) from /data/app/~~tCDOBzlpqGzwWkrFQH5mPg==/com.ling.notes_android-kN-F7OOLFLiM9hCoTiNn6Q==/base.apk!classes14.dex (domain=app) using linking: denied
+12-27 14:39:00.207 18664 18664 E g.notes_android: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->setSelection(Landroid/view/accessibility/AccessibilityNodeInfo$Selection;)V (runtime_flags=0, domain=platform, api=blocked) from /data/app/~~tCDOBzlpqGzwWkrFQH5mPg==/com.ling.notes_android-kN-F7OOLFLiM9hCoTiNn6Q==/base.apk!classes14.dex (domain=app) using linking: denied
+12-27 14:39:00.207 18664 18664 E g.notes_android: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->setSelection(Landroid/view/accessibility/AccessibilityNodeInfo$Selection;)V (runtime_flags=0, domain=platform, api=blocked) from /data/app/~~tCDOBzlpqGzwWkrFQH5mPg==/com.ling.notes_android-kN-F7OOLFLiM9hCoTiNn6Q==/base.apk!classes14.dex (domain=app) using linking: denied
+12-27 14:39:00.264 18696 18696 W AccessibilityNodeInfoDumper: Fetch time: 67ms
+12-27 14:39:00.265   651  2244 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-27 14:39:00.266   651  2244 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-27 14:39:00.266   651  2244 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-27 14:39:00.266   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.266   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.266  1420  3938 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-27 14:39:00.267   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.267  1420  1751 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-27 14:39:00.267   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.268   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.268   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.268  1420  1751 I AiAiEcho: EchoTargets: 
+12-27 14:39:00.268  1420  1751 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 14:39:00.268  1420  1751 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-27 14:39:00.268 18696 18706 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-27 14:39:00.268 18696 18705 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-27 14:39:00.269  1420  1751 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-27 14:39:00.269 18696 18696 D AndroidRuntime: Shutting down VM
+12-27 14:39:00.270   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.270   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.270   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.270   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.271   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.271   651   651 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.271   651   651 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-27 14:39:00.271  1420  1751 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-27 14:39:00.271  1420  1751 I AiAiEcho: EchoTargets: 
+12-27 14:39:00.271  1420  1751 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 14:39:00.271  1420  1751 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-27 14:39:00.271  1420  1751 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-27 14:39:00.271  1420  1751 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-27 14:39:00.272  1420  1751 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-27 14:39:00.283  1039  1039 D SsBaseTemplateCard: No text view can be set up
+12-27 14:39:00.283  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:39:00.283  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:39:00.283  1039  1039 D SsBaseTemplateCard: Passed-in item info is null
+12-27 14:39:00.283  1039  1039 I SsBaseTemplateCard: Secondary card pane is null
+12-27 14:39:00.283   904   904 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-27 14:39:00.437   651   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.454   651   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 14:39:00.715   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:00.715   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:00.715   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:00.715   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:00.715   651   803 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:00.962  1867  1867 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-27 14:39:01.094   651   800 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:01.119   651   800 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:01.120   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:01.122   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:01.122   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:01.125   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:01.129   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:01.129   651   801 W BestClock: java.time.DateTimeException: No network time available
+12-27 14:39:01.191   651   751 D ActivityManager: freezing 18241 com.google.android.apps.wellbeing
+12-27 14:39:01.192   651   809 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-27 14:39:01.193   651   809 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-27 14:39:01.193   651   809 D InetDiagMessage: Destroyed live tcp sockets for uids={10147} in 1ms
+12-27 14:39:01.314 18727 18727 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-27 14:39:01.314 18727 18727 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-27 14:39:01.315 18727 18727 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-27 14:39:01.318   514   537 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+12-27 14:39:01.318   514   537 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+12-27 14:39:01.418 18664 18729 D ProfileInstaller: Installing profile for com.ling.notes_android
+12-27 14:39:01.494   651   689 W IPCThreadState: Sending oneway calls to frozen process.

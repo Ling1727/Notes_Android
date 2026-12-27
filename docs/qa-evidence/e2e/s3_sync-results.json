@@ -1,0 +1,57 @@
+[
+ {
+  "name": "home screen available",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "同步与备份 jumps to Profile tab",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "sync card visible after jump",
+  "ok": true,
+  "detail": "['sync_button', 'sync_card']"
+ },
+ {
+  "name": "sync card states 未配置 · 即将支持 + reserved stack",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "sync card states local mode, nothing uploaded",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "sync tap shows snackbar 同步服务尚未配置，笔记已安全保存在本机",
+  "ok": true,
+  "detail": "'同步服务尚未配置，笔记已安全保存在本机'"
+ },
+ {
+  "name": "snackbar auto-dismissed and consumed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "sync button back to 检查同步服务",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no app network call logged (no okhttp / api.moji-notes lines)",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "no crash/ANR lines for app in logcat",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty",
+  "ok": true,
+  "detail": "[]"
+ }
+]

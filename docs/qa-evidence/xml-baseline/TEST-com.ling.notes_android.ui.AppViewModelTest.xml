@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.ui.AppViewModelTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.924Z" hostname="DESKTOP-SN1AAQH" time="0.032">
+  <properties/>
+  <testcase name="clearLoginError_removesError" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.009"/>
+  <testcase name="initialState_defaultsToLoggedOutAndLight" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.001"/>
+  <testcase name="login_emptyFields_showSpecificValidationMessagesWithoutCallingRepository" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.002"/>
+  <testcase name="logout_clearsSessionRouteAndToken" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.002"/>
+  <testcase name="openEditor_createsFreshEntryIdsAndCloseClearsRoute" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.003"/>
+  <testcase name="openEditor_isIgnoredWhileLoggedOut" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.002"/>
+  <testcase name="theme_toggleAndSet_persistToSettingsRepository" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.002"/>
+  <testcase name="login_validCredentials_trimsAccountAndEntersApp" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.008"/>
+  <testcase name="initialState_reflectsPersistedSessionAndTheme" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.001"/>
+  <testcase name="login_invalidCredentials_keepsUserOnLoginWithError" classname="com.ling.notes_android.ui.AppViewModelTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

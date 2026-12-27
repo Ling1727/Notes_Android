@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.markdown.MarkdownParserTest" tests="47" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.483Z" hostname="DESKTOP-SN1AAQH" time="0.178">
+  <properties/>
+  <testcase name="fencedCodeKeepsMarkdownLiteral" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.004"/>
+  <testcase name="linksWithParenthesesAngleBracketsAndFormatting" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.003"/>
+  <testcase name="blockQuoteCanContainListsAndCodeBlocks" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="nestedEmphasisCombinations" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="atxHeadingsSupportAllSixLevels" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.002"/>
+  <testcase name="plainTextRemovesMarkersAndFlattensBlocks" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.002"/>
+  <testcase name="listEndsAtUnindentedBlocksAndBlankLines" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="paragraphsAreSeparatedByBlankLinesAndSupportContinuation" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="fencedCodeBlockWithoutLanguageAndWithTildes" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="blockQuoteSupportsMultipleParagraphsAndNesting" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="taskListItemsCanContainNestedTasks" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="veryLongLinesAndHugeMarkerRunsDoNotCrash" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.026"/>
+  <testcase name="images" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="headingRequiresSpaceAndStripsClosingHashes" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="boldItalicAndStrikethrough" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="bomAndCrlfLineEndingsAreNormalized" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="longerFencesAndIndentedFencesAreHandled" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="strikethroughRequiresADoubleTilde" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="emptyAndMarkerOnlyListItemsAreTolerated" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="backslashEscapesInlineMarkers" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="taskListItemsRecognizeTodoAndDone" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="deepNestingIsBoundedInsteadOfOverflowingTheStack" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.017"/>
+  <testcase name="unorderedListsSupportDashStarAndPlus" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="links" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="blockConstructsInterruptParagraphs" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="orderedListCanNestInsideUnorderedItem" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="nestedLinkInsideLabelIsParsed" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="nestedUnorderedList" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="listItemsCanContainCodeFencesAndQuotes" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="blockQuoteBasics" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="emptyAndWhitespaceOnlyInputProduceNoBlocks" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="malformedUnclosedMarkersDegradeGracefully" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="malformedLinksDegradeToLiteralText" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="orderedListsKeepStartNumberAndSequence" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="thematicBreaksSupportDashesStarsAndUnderscores" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="inlineCodeSpans" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="nestedListWithFourSpaceIndent" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="multiLineListItemsJoinParagraphsAndSupportLazyContinuation" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="mixedDocumentParsesIntoExpectedStructure" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="pathologicalBracketsAndMarkerRunsAreBounded" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.111"/>
+  <testcase name="orderedListOnlyInterruptsParagraphWhenItStartsAtOne" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="softAndHardLineBreaks" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="underscoresInsideWordsAreNotEmphasis" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="escapedBlockMarkersDoNotStartBlocks" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="headingRendersInlineFormatting" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.001"/>
+  <testcase name="unclosedFenceExtendsToEndOfDocument" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <testcase name="fencedCodeBlockWithLanguage" classname="com.ling.notes_android.markdown.MarkdownParserTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

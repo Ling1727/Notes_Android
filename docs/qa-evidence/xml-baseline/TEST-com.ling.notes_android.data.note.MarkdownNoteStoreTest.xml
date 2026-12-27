@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.data.note.MarkdownNoteStoreTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:03.904Z" hostname="DESKTOP-SN1AAQH" time="0.302">
+  <properties/>
+  <testcase name="readAll ignores leftover temp files" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.174"/>
+  <testcase name="read returns null for missing notes and invalid ids" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.006"/>
+  <testcase name="readAll returns good notes even when a corrupt file sits between them" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.015"/>
+  <testcase name="write rejects unsafe ids and never touches files outside the notes directory" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.008"/>
+  <testcase name="readAll returns empty when the notes directory does not exist yet" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.004"/>
+  <testcase name="read returns the exact note written including raw body and special title" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.01"/>
+  <testcase name="write creates the notes directory and a self contained md file" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.007"/>
+  <testcase name="write overwrites an existing note without leaving temp files or duplicates" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.007"/>
+  <testcase name="readAll skips corrupt and unrelated files instead of failing" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.022"/>
+  <testcase name="readAll reflects external file deletions" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.015"/>
+  <testcase name="delete removes the file and safely ignores missing notes and invalid ids" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.01"/>
+  <testcase name="two store instances over the same directory see the same notes" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.012"/>
+  <testcase name="a corrupt file is repaired by writing a valid note with the same id" classname="com.ling.notes_android.data.note.MarkdownNoteStoreTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.network.SyncManagerTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.859Z" hostname="DESKTOP-SN1AAQH" time="0.026">
+  <properties/>
+  <testcase name="configured sync merges both directions by newest updatedAt and reports counts" classname="com.ling.notes_android.network.SyncManagerTest" time="0.004"/>
+  <testcase name="local notes are uploaded when the server has none" classname="com.ling.notes_android.network.SyncManagerTest" time="0.002"/>
+  <testcase name="a sync with no local or remote notes succeeds with zero counts" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="a failing local refresh maps to a local storage failure before any network call" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="http failure maps to a failure result that includes the status code" classname="com.ling.notes_android.network.SyncManagerTest" time="0.002"/>
+  <testcase name="a cancellation exception from the api is rethrown" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="a failing put aborts the sync and maps to a failure" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="a failing local save maps to a local storage failure" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="equal timestamp with different content keeps the local copy and uploads it" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="network io failure maps to a failure result without throwing" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="cancelling the calling coroutine cancels the in-flight sync" classname="com.ling.notes_android.network.SyncManagerTest" time="0.004"/>
+  <testcase name="remote payloads with unsafe or missing ids are ignored" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="equal timestamp and identical content is a no op" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="not configured returns NotConfigured without touching network or repository" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="remote only notes are saved locally" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="unexpected failures map to a generic failure" classname="com.ling.notes_android.network.SyncManagerTest" time="0.001"/>
+  <testcase name="duplicate remote ids keep the newest remote copy" classname="com.ling.notes_android.network.SyncManagerTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

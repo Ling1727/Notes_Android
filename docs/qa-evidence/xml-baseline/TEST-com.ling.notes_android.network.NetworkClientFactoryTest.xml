@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.network.NetworkClientFactoryTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.802Z" hostname="DESKTOP-SN1AAQH" time="0.013">
+  <properties/>
+  <testcase name="logging interceptor is added only when requested and sits before auth" classname="com.ling.notes_android.network.NetworkClientFactoryTest" time="0.003"/>
+  <testcase name="ok http client configures timeouts and the auth interceptor" classname="com.ling.notes_android.network.NetworkClientFactoryTest" time="0.001"/>
+  <testcase name="blank base urls are rejected" classname="com.ling.notes_android.network.NetworkClientFactoryTest" time="0.002"/>
+  <testcase name="createSyncApi builds a retrofit service from a base url without a trailing slash" classname="com.ling.notes_android.network.NetworkClientFactoryTest" time="0.005"/>
+  <testcase name="normalizeBaseUrl trims whitespace and keeps a single trailing slash" classname="com.ling.notes_android.network.NetworkClientFactoryTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

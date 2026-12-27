@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.network.NoteDtoTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.816Z" hostname="DESKTOP-SN1AAQH" time="0.011">
+  <properties/>
+  <testcase name="domain note maps to dto and back without loss" classname="com.ling.notes_android.network.NoteDtoTest" time="0.0"/>
+  <testcase name="toNote throws for an unsafe payload" classname="com.ling.notes_android.network.NoteDtoTest" time="0.001"/>
+  <testcase name="missing optional fields become empty strings and zero timestamps" classname="com.ling.notes_android.network.NoteDtoTest" time="0.005"/>
+  <testcase name="backend payload with extra fields maps to a note" classname="com.ling.notes_android.network.NoteDtoTest" time="0.002"/>
+  <testcase name="gson round trip preserves special characters and markdown" classname="com.ling.notes_android.network.NoteDtoTest" time="0.0"/>
+  <testcase name="unsafe or missing ids are rejected" classname="com.ling.notes_android.network.NoteDtoTest" time="0.001"/>
+  <testcase name="null strings in a payload never leak into the domain model" classname="com.ling.notes_android.network.NoteDtoTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.data.repository.AuthRepositoryImplTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.226Z" hostname="DESKTOP-SN1AAQH" time="0.029">
+  <properties/>
+  <testcase name="default theme is light on a fresh store" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.013"/>
+  <testcase name="failed login never replaces an existing session or stored token" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.005"/>
+  <testcase name="successful login publishes a session and persists token and username" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.002"/>
+  <testcase name="logout clears the session and persisted credentials" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.002"/>
+  <testcase name="login trims surrounding whitespace in the username only" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.001"/>
+  <testcase name="partial or blank persisted credentials do not restore a session" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.0"/>
+  <testcase name="session is restored from storage by a new instance" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.001"/>
+  <testcase name="every successful login issues a fresh moji token and persists the latest one" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.001"/>
+  <testcase name="wrong credentials are rejected without creating a session or storage entries" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.003"/>
+  <testcase name="demo credentials match the contract" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.0"/>
+  <testcase name="injected token generator is used and persisted" classname="com.ling.notes_android.data.repository.AuthRepositoryImplTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

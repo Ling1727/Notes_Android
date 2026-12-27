@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.network.SyncApiContractTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.828Z" hostname="DESKTOP-SN1AAQH" time="0.006">
+  <properties/>
+  <testcase name="getNote is a suspend GET of api v1 notes id" classname="com.ling.notes_android.network.SyncApiContractTest" time="0.002"/>
+  <testcase name="putNote is a suspend PUT of api v1 notes id with path and body" classname="com.ling.notes_android.network.SyncApiContractTest" time="0.002"/>
+  <testcase name="getNotes is a suspend GET of api v1 notes" classname="com.ling.notes_android.network.SyncApiContractTest" time="0.001"/>
+  <testcase name="sync api is a retrofit interface" classname="com.ling.notes_android.network.SyncApiContractTest" time="0.0"/>
+  <testcase name="deleteNote is a suspend DELETE of api v1 notes id" classname="com.ling.notes_android.network.SyncApiContractTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

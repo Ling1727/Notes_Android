@@ -1,0 +1,142 @@
+[
+ {
+  "name": "precondition: exactly one token before logout",
+  "ok": true,
+  "detail": "['moji_c8071f5c8f5146f4b7cd244ee5ce8823']"
+ },
+ {
+  "name": "home screen available",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "scrolling Profile reveals 退出登录",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "storage section: 本地 Markdown / 3 个文件 / filesDir/notes/ / 仅保存在此设备",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "footer version 1.0 visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "logout button opens confirm dialog",
+  "ok": true,
+  "detail": "'退出登录？'"
+ },
+ {
+  "name": "dialog explains notes stay on device",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "logout dialog buttons are tagged",
+  "ok": true,
+  "detail": "['logout_cancel_button', 'logout_confirm_button']"
+ },
+ {
+  "name": "取消 closes the dialog and stays logged in on Profile",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "cancel keeps token",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "确认退出 returns to login screen",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home is gone after logout",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "login form is shown again",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "logout removes the token from MMKV",
+  "ok": false,
+  "detail": "['moji_c8071f5c8f5146f4b7cd244ee5ce8823']"
+ },
+ {
+  "name": "old token bytes are not present in MMKV",
+  "ok": false,
+  "detail": ""
+ },
+ {
+  "name": "notes_seeded marker still present after logout",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "logout keeps all 3 .md files",
+  "ok": true,
+  "detail": "['c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b.md', 'markdown-cheatsheet.md', 'welcome-to-moji.md']"
+ },
+ {
+  "name": "note file contents unchanged by logout",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "restart after logout shows login screen (no auto-login)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no home_screen after logout+restart",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "still no token after restart",
+  "ok": false,
+  "detail": ""
+ },
+ {
+  "name": "login screen still uses persisted LIGHT theme",
+  "ok": true,
+  "detail": "{'(10, 1500)': '#FAFAFA', '(10, 2400)': '#FAFAFA', '(1270, 1500)': '#FAFAFA'}"
+ },
+ {
+  "name": "re-login with demo credentials works",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "all 3 notes still listed after re-login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "QA note card still present after re-login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "re-login issues a fresh token stored in MMKV",
+  "ok": false,
+  "detail": "['moji_8afdcb5fea1d467ebb68f2d1caa73168', 'moji_c8071f5c8f5146f4b7cd244ee5ce8823']"
+ },
+ {
+  "name": "no crash/ANR lines for app in logcat",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty",
+  "ok": true,
+  "detail": "[]"
+ }
+]

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.network.SyncStackIntegrationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.886Z" hostname="DESKTOP-SN1AAQH" time="0.035">
+  <properties/>
+  <testcase name="sync runs through retrofit gson and okhttp with the bearer token attached" classname="com.ling.notes_android.network.SyncStackIntegrationTest" time="0.035"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

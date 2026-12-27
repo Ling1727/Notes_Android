@@ -1,0 +1,87 @@
+[
+ {
+  "name": "final APK cold launch auto-logs in with existing data",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "existing 3 notes survive APK upgrade (QA E2E Note Final + 2 seeds)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "existing edited note opens on final APK with saved content",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "clean data shows login screen",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "default light on clean login",
+  "ok": true,
+  "detail": "{'(10, 1500)': '#FAFAFA', '(10, 2400)': '#FAFAFA', '(1270, 1500)': '#FAFAFA'}"
+ },
+ {
+  "name": "no token after pm clear",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "ling/123456 login works on final APK",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "clean first login seeds exactly 2 sample notes",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "clean home is light",
+  "ok": true,
+  "detail": "{'(8, 500)': '#FAFAFA', '(8, 1000)': '#FAFAFA', '(8, 1600)': '#FAFAFA'}"
+ },
+ {
+  "name": "2 .md files after seeding",
+  "ok": true,
+  "detail": "['markdown-cheatsheet.md', 'welcome-to-moji.md']"
+ },
+ {
+  "name": "one token persisted after login",
+  "ok": true,
+  "detail": "['moji_f6f9e3ed59914602b5651dafd276af87']"
+ },
+ {
+  "name": "no crash/ANR lines on final APK (logcat)",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty on final APK",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "no FATAL/ANR in exit-info",
+  "ok": true,
+  "detail": "ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)\r\nLast Timestamp of Persistence Into Persistent Storage: 2026-12-27 14:23:38.514\r\n  package: com."
+ },
+ {
+  "name": "final state is the clean login page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "final state has no notes and no token",
+  "ok": false,
+  "detail": "files=['markdown-cheatsheet.md', 'welcome-to-moji.md'] tokens=[]"
+ },
+ {
+  "name": "final state launch has no crash lines",
+  "ok": true,
+  "detail": "[]"
+ }
+]

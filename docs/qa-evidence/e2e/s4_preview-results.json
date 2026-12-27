@@ -1,0 +1,152 @@
+[
+ {
+  "name": "home screen available",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "tapping a card opens editor preview",
+  "ok": true,
+  "detail": "'Markdown 速查'"
+ },
+ {
+  "name": "top bar shows 笔记详情 and delete action",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "preview shows full title + meta",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "preview renders headings/bold/italic/strike/code without raw markers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "preview renders inline code text for heading markers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "scrolling reaches the end of the full content",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "nested list rendered (小香蕉（嵌套一层）)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "ordered list rendered (先写下想法)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "task list rendered with checkbox state",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "quote rendered",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "fenced code block rendered with language content",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "link rendered as text",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "编辑 mode shows title + content fields",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "top bar switches to 编辑笔记",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "raw markdown intact in edit field",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "title field holds Markdown 速查",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "switching back to preview hides edit fields",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "back from clean preview returns to home without dialog",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "opening/closing cheatsheet did not rewrite any note file",
+  "ok": true,
+  "detail": "before='total 32\\ndrwx------ 2 u0_a220 u0_a220 4096 2026-12-27 14:27 .\\ndrwxrwx--x 4 u0_a2' after='total 32\\ndrwx------ 2 u0_a220 u0_a220 4096 2026-12-27 14:27 .\\ndrwxrwx--x 4 u0_a2'"
+ },
+ {
+  "name": "welcome note opens in preview",
+  "ok": true,
+  "detail": "'欢迎来到墨记'"
+ },
+ {
+  "name": "welcome renders H2 sections and bold task items",
+  "ok": true,
+  "detail": "['打开右上角的 ⋮ 菜单，切换深浅外观、查看「关于墨记」，或前往「我的」检查同步服务', '点击右下角的 + 按钮，新建一篇笔记']"
+ },
+ {
+  "name": "welcome task checkboxes are unchecked (未完成)",
+  "ok": true,
+  "detail": "['保存笔记', '删除笔记', '未完成', '编辑模式', '返回', '预览模式']"
+ },
+ {
+  "name": "welcome body has no raw ** markers",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "welcome full content reachable (开场 + 结尾)",
+  "ok": true,
+  "detail": "['准备好了吗？点击 + 或「新建笔记」，写下第一条属于你的墨记。']"
+ },
+ {
+  "name": "welcome mentions sync reserved + local only",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "back from welcome preview returns to home",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "opening/closing welcome did not rewrite any note file",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no crash/ANR lines for app in logcat",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty",
+  "ok": true,
+  "detail": "[]"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "name": "home screen available",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "FAB opens new note editor",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "top bar shows 新建笔记",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "new note defaults to edit mode (title/content fields, no preview title)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "new note has no delete entry",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "empty edit fields show placeholders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "title typed correctly",
+  "ok": true,
+  "detail": "'QA E2E Note'"
+ },
+ {
+  "name": "markdown characters typed correctly (** # - and newlines)",
+  "ok": true,
+  "detail": "'Hello QA note\\n**bold** QA\\n# Heading QA\\n- item QA'"
+ },
+ {
+  "name": "preview shows draft title QA E2E Note",
+  "ok": true,
+  "detail": "'QA E2E Note'"
+ },
+ {
+  "name": "draft markdown rendered: heading without #, bold without **, list without -",
+  "ok": true,
+  "detail": "编辑 | 预览 | QA E2E Note | 新建草稿 | 未保存的更改 | 32 字 | Hello QA note bold QA | Heading QA | • | item QA | 新建笔记 | 保存 | 编辑模式 | 预览模式 | 返回 | 保存笔记"
+ },
+ {
+  "name": "new draft meta shows 新建草稿",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "not saved yet: dirty badge visible in preview",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "saving a new note closes the editor",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home count becomes 3 篇",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "new card titled QA E2E Note appears in list",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "new card has a UUID-based tag",
+  "ok": true,
+  "detail": "note_card_c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b"
+ },
+ {
+  "name": "new note sorts to the top of the list",
+  "ok": true,
+  "detail": "new=(60, 560, 1220, 907) welcome=(60, 943, 1220, 1449)"
+ },
+ {
+  "name": "card excerpt shows the body plain text",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "three .md files on disk",
+  "ok": true,
+  "detail": "['c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b.md', 'markdown-cheatsheet.md', 'welcome-to-moji.md']"
+ },
+ {
+  "name": "exactly one new .md file",
+  "ok": true,
+  "detail": "['c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b.md']"
+ },
+ {
+  "name": "new file has well-formed front matter + body",
+  "ok": true,
+  "detail": "'---\\nid: \"c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b\"\\ntitle: \"QA E2E Note\"\\ncreatedAt: 1'"
+ },
+ {
+  "name": "file id matches file name and is UUID-like",
+  "ok": true,
+  "detail": "c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b.md vs c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b"
+ },
+ {
+  "name": "file title is QA E2E Note",
+  "ok": true,
+  "detail": "'QA E2E Note'"
+ },
+ {
+  "name": "timestamps are sane epoch millis (created == updated, within 1s)",
+  "ok": true,
+  "detail": "created=1798381947349 updated=1798381947349"
+ },
+ {
+  "name": "file body preserves raw Markdown exactly as typed",
+  "ok": true,
+  "detail": "'Hello QA note\\n**bold** QA\\n# Heading QA\\n- item QA'"
+ },
+ {
+  "name": "new card tag matches note id",
+  "ok": true,
+  "detail": "note_card_c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b vs c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b"
+ },
+ {
+  "name": "existing notes untouched (seed files still present)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "token unchanged by note save",
+  "ok": true,
+  "detail": "['moji_c8071f5c8f5146f4b7cd244ee5ce8823']"
+ },
+ {
+  "name": "no crash/ANR lines for app in logcat",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty",
+  "ok": true,
+  "detail": "[]"
+ }
+]

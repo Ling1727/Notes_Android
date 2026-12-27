@@ -1,0 +1,142 @@
+[
+ {
+  "name": "clean launch shows login screen",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "default theme is light on login (background #FAFAFA at some sample)",
+  "ok": true,
+  "detail": "{'(10, 1500)': '#FAFAFA', '(10, 2400)': '#FAFAFA', '(1270, 1500)': '#FAFAFA', '(640, 2760)': '#FAFAFA'}"
+ },
+ {
+  "name": "login shows brand + title 登录到墨记",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "login has username field",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "login has password field",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "login has submit button",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "login shows demo account ling / 123456",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "empty submit shows 请输入账号和密码",
+  "ok": true,
+  "detail": "'请输入账号和密码'"
+ },
+ {
+  "name": "wrong credentials show inline error",
+  "ok": true,
+  "detail": "'账号或密码不正确，请检查后重试'"
+ },
+ {
+  "name": "wrong credentials stay on login screen",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "ling / 123456 enters home",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home light background #FAFAFA",
+  "ok": true,
+  "detail": "{'(8, 500)': '#FAFAFA', '(8, 1000)': '#FAFAFA', '(8, 1600)': '#FAFAFA', '(1270, 900)': '#FAFAFA'}"
+ },
+ {
+  "name": "top bar brand 墨记 + overflow button",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "two seeded note cards",
+  "ok": true,
+  "detail": "['note_card_markdown-cheatsheet', 'note_card_welcome-to-moji']"
+ },
+ {
+  "name": "cards show title + excerpt",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "overview count 2 篇",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "FAB add note present",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "bottom tabs 笔记 / 我的 present",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "top bar brand is left, overflow is right",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "filesDir/notes has exactly two .md files",
+  "ok": true,
+  "detail": "['markdown-cheatsheet.md', 'welcome-to-moji.md']"
+ },
+ {
+  "name": "welcome file starts with front matter delimiter + id/title/timestamps",
+  "ok": true,
+  "detail": "'---\\nid: \"welcome-to-moji\"\\ntitle: \"欢迎来到墨记\"\\ncreatedAt: 1798381649944\\nupdatedAt: 1798381649944\\n---\\n> 把想法写下来，让笔记安静地留在你的设备上。\\n'"
+ },
+ {
+  "name": "welcome body keeps raw Markdown (H2, task list, quote)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "cheatsheet body keeps raw fence with language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "MMKV holds exactly one moji_ token (32 hex chars)",
+  "ok": true,
+  "detail": "['moji_c8071f5c8f5146f4b7cd244ee5ce8823']"
+ },
+ {
+  "name": "MMKV file contains auth_token / auth_username / notes_seeded keys",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "MMKV does not have theme_mode yet (default light untouched)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no crash/ANR lines for app in logcat",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty",
+  "ok": true,
+  "detail": "[]"
+ }
+]

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" tests="34" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.960Z" hostname="DESKTOP-SN1AAQH" time="0.101">
+  <properties/>
+  <testcase name="openNewNoteStartsBlankDraftInEditMode" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.005"/>
+  <testcase name="loadFailureShowsErrorStateAndRetryLoadsTheNote" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.007"/>
+  <testcase name="backOnCleanExistingNoteClosesWithoutDialog" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="openMissingNoteShowsNotFoundAndBackClosesWithoutConfirmation" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.003"/>
+  <testcase name="newNoteSaveFailureKeepsDraftOpenSoTheUserCanRetry" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.005"/>
+  <testcase name="saveWithBlankTitleAndContentShowsValidationMessageAndPersistsNothing" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.001"/>
+  <testcase name="consumeMessageOnlyClearsTheMatchingMessageAndNewEventsGetFreshIds" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="backOnCleanNewDraftClosesImmediatelyWithoutDialogAndLocksFurtherActions" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.001"/>
+  <testcase name="openExistingNoteShowsLoadingThenPreviewWithFullContent" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.005"/>
+  <testcase name="switchingEntryWhileLoadingIgnoresTheStaleResult" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="savingExistingNoteKeepsCreatedAtUpdatesTimestampStaysOnPreviewAndReportsSaved" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.003"/>
+  <testcase name="displayTitleFallsBackToUntitledForBlankDraftTitle" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.001"/>
+  <testcase name="savingNewNoteWithBlankTitleUsesUntitledKeepsRawBodyAndCloses" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="openNewDraftWithSameEntryIdKeepsTypedDraft" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="savingExistingNoteWithBlankTitleFallsBackToUntitledAndKeepsBodyRaw" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.004"/>
+  <testcase name="backOnDirtyDraftAsksForConfirmationAndSupportsKeepEditingAndDiscard" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="deleteIsOnlyAvailableForExistingNotes" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="editedExistingNoteCanBeSavedAfterSwitchingBackToPreview" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="saveFailureShowsErrorKeepsDraftDirtyAndAllowsRetry" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="savingNewNoteWithTitleOnlyIsAllowedAndTrimsTheTitle" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.001"/>
+  <testcase name="repeatedSaveTapsWhileSavingAreIgnoredAndDraftEditsAreLocked" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.001"/>
+  <testcase name="openWithSameEntryIdIsIdempotentAndPreservesUnsavedDraft" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.001"/>
+  <testcase name="closedNewNoteStaysClosedAndUnchangedWhenOpenIsCalledAgainWithSameEntryId" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.011"/>
+  <testcase name="backOnDirtyExistingNoteAsksForConfirmationAndDiscardDropsUnsavedChanges" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="repeatedDeleteTapsWhileDeletingAreIgnored" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.005"/>
+  <testcase name="editingUpdatesDraftAndPreviewAlwaysRendersTheLiveDraft" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="backOnFailedLoadClosesWithoutConfirmation" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="deleteExistingNoteAsksForConfirmationThenDeletesAndCloses" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="openWithNewEntryIdResetsDraftAndLoadsTheRequestedNote" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="modeSwitchingIsIgnoredUntilTheNoteIsReady" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="titleInputCollapsesNewlinesToSpaces" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.001"/>
+  <testcase name="deletingADirtyExistingNoteDeletesThePersistedNoteWithoutUnsavedPrompt" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.003"/>
+  <testcase name="eachNewNoteSaveUsesAFreshUuid" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.002"/>
+  <testcase name="deleteFailureShowsErrorKeepsPageOpenAndAllowsRetry" classname="com.ling.notes_android.ui.editor.NoteEditorViewModelTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

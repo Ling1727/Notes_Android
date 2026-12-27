@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.data.note.NoteFileCodecTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.209Z" hostname="DESKTOP-SN1AAQH" time="0.014">
+  <properties/>
+  <testcase name="empty title round trips and stays distinct from a missing title" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="decode rejects missing or malformed fields" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="encode rejects ids that are unsafe as file names" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="round trip preserves titles that look like json or markup" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="body with trailing spaces and delimiter like lines is preserved exactly" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="empty body round trips" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="decode rejects content without front matter" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="decode ignores comments, blank lines and unknown front matter fields" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="decode enforces the expected id when one is provided" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="body containing front matter delimiters is preserved" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="decode rejects ids that are unsafe or malformed" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.002"/>
+  <testcase name="body that starts with a delimiter line is preserved" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="decode accepts unquoted values and colons in an unquoted title" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="decode tolerates CRLF front matter and a UTF-8 BOM" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="large body round trips without truncation" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.002"/>
+  <testcase name="round trip is stable when re-encoded" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="round trip preserves leading and trailing whitespace in the body" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="round trip preserves special characters in the title" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="decode rejects unterminated front matter" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="decoding never returns a note for random garbage" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="decode accepts a closing delimiter at end of file without a trailing newline" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="encode writes JSON escaped front matter followed by the raw body" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="encode keeps the front matter on single lines even for a multi line title" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.001"/>
+  <testcase name="round trip preserves markdown body including horizontal rules and code fences" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <testcase name="isValidId accepts only the documented ascii charset" classname="com.ling.notes_android.data.note.NoteFileCodecTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.network.AuthInterceptorTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.667Z" hostname="DESKTOP-SN1AAQH" time="0.134">
+  <properties/>
+  <testcase name="reads the token lazily for every request" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.125"/>
+  <testcase name="leaves the request untouched when the token is null or blank" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.003"/>
+  <testcase name="passes through the existing authorization header when there is no token" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.001"/>
+  <testcase name="adds a bearer authorization header when a token is available" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.001"/>
+  <testcase name="preserves other headers method url and body" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.001"/>
+  <testcase name="trims whitespace around the token" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.001"/>
+  <testcase name="overrides a stale authorization header with the current token" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.001"/>
+  <testcase name="interceptor constants match the contract" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.0"/>
+  <testcase name="invokes the token provider exactly once per request" classname="com.ling.notes_android.network.AuthInterceptorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

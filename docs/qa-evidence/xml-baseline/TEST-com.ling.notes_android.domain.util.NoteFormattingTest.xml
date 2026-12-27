@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.domain.util.NoteFormattingTest" tests="30" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:04.462Z" hostname="DESKTOP-SN1AAQH" time="0.015">
+  <properties/>
+  <testcase name="plainText strips block markers and folds whitespace" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="formatRelativeTime shows yesterday across midnight" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="excerpt title heading comparison ignores case" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="excerpt skips a leading H1 that repeats the note title" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="excerpt applies truncation after skipping the repeated title heading" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="wordCount counts non whitespace characters of the plain text" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="excerpt returns empty for notes without text" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="excerpt honours a custom max length and trims a trailing space before the ellipsis" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="formatRelativeTime shows the full year for earlier years and yesterday across new year" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="plainText strips inline markers and keeps link text and image alt" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="formatRelativeTime uses the default timezone for day boundaries" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="excerpt truncates long text to the default 110 characters and appends an ellipsis" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="plainText handles empty whitespace only and markdown only content" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="plainText folds windows and lone carriage return line endings" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="excerpt keeps a leading H1 that differs from the note title" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="excerpt never splits a surrogate pair" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="formatFullTime renders chinese date and 24 hour time" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="formatRelativeTime shows just now for under a minute" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="excerpt only skips a heading on the first non blank line" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="excerpt returns plain text unchanged when it fits" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="excerpt is empty when the only content is the repeated title heading" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="plainText keeps fenced code content and drops only the fence lines" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="plainText and wordCount are unchanged by the excerpt title skip" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="formatRelativeTime shows month and day for earlier dates in the same year" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="excerpt uses the untitled fallback when comparing the leading H1" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="plainText strips nested blockquotes and nested list indentation" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="plainText keeps escaped markers literal and protects snake_case" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <testcase name="formatRelativeTime shows today with hours and minutes from one minute ago" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="plainText keeps task item text and strips html tags and autolinks" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.001"/>
+  <testcase name="excerpt measures length after stripping markdown" classname="com.ling.notes_android.domain.util.NoteFormattingTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ling.notes_android.ui.home.NotesViewModelTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-27T14:11:05.063Z" hostname="DESKTOP-SN1AAQH" time="0.017">
+  <properties/>
+  <testcase name="init_loadsNotesAndClearsLoading" classname="com.ling.notes_android.ui.home.NotesViewModelTest" time="0.004"/>
+  <testcase name="syncNow_failureAndException_areReportedGracefully" classname="com.ling.notes_android.ui.home.NotesViewModelTest" time="0.005"/>
+  <testcase name="syncNow_whenNotConfigured_explainsLocalStorage" classname="com.ling.notes_android.ui.home.NotesViewModelTest" time="0.001"/>
+  <testcase name="syncNow_successWithoutChanges_reportsUpToDate" classname="com.ling.notes_android.ui.home.NotesViewModelTest" time="0.002"/>
+  <testcase name="syncNow_ignoresSecondTapWhileSyncing" classname="com.ling.notes_android.ui.home.NotesViewModelTest" time="0.001"/>
+  <testcase name="syncNow_success_reportsUploadAndDownloadCounts" classname="com.ling.notes_android.ui.home.NotesViewModelTest" time="0.002"/>
+  <testcase name="init_refreshFailure_stopsLoadingAndShowsNotice" classname="com.ling.notes_android.ui.home.NotesViewModelTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

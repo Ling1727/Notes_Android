@@ -1,0 +1,137 @@
+[
+ {
+  "name": "relaunch auto-logs in to home",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "login screen not shown after relaunch",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "notes still listed after relaunch (2 篇)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "light theme persisted across restart",
+  "ok": true,
+  "detail": "{'(8, 500)': '#FAFAFA', '(8, 1000)': '#FAFAFA', '(8, 1600)': '#FAFAFA', '(1270, 900)': '#FAFAFA'}"
+ },
+ {
+  "name": "same MMKV token after restart",
+  "ok": true,
+  "detail": "['moji_c8071f5c8f5146f4b7cd244ee5ce8823']"
+ },
+ {
+  "name": "overflow menu opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "menu has 切换为深色 / 同步与备份 / 关于墨记",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "about dialog opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "about shows version 1.0 + local markdown + offline-first + sync coming",
+  "ok": true,
+  "detail": "关于墨记\n版本 1.0\n墨\n墨记\nMOJI NOTES\n一款本地优先的 Markdown 笔记应用。把想法安静地写下来，离线也能随时翻阅。\n本地 Markdown 存储\n每篇笔记保存为一个 .md 文件，位于应用内部存储的 notes/ 目录。\n离线优先\n无需网络即可记录与阅读，数据仅保存在此设备。\n云端同步即将支持\n"
+ },
+ {
+  "name": "about dialog closes",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "menu closed after toggle",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home turns dark (#171717) immediately",
+  "ok": true,
+  "detail": "{'(8, 500)': '#171717', '(8, 1000)': '#171717', '(8, 1600)': '#171717', '(1270, 900)': '#171717'}"
+ },
+ {
+  "name": "MMKV persisted theme_mode=DARK",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "dark restart auto-logs in",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "dark theme persisted across restart",
+  "ok": true,
+  "detail": "{'(8, 500)': '#171717', '(8, 1000)': '#171717', '(8, 1600)': '#171717', '(1270, 900)': '#171717'}"
+ },
+ {
+  "name": "Profile tab opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "profile shows account ling + local mode",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "profile shows 当前为深色",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "profile shows stats / appearance / logout entries",
+  "ok": false,
+  "detail": ""
+ },
+ {
+  "name": "profile sync card is visible with 未配置 · 即将支持",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "profile shows 当前为浅色 after switch",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "profile switches to light background (#FAFAFA)",
+  "ok": true,
+  "detail": "{'(8, 500)': '#FAFAFA', '(8, 1200)': '#FAFAFA', '(8, 2000)': '#FAFAFA', '(1270, 900)': '#FAFAFA'}"
+ },
+ {
+  "name": "MMKV persisted theme_mode=LIGHT",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "light restart auto-logs in",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "light theme persisted across restart",
+  "ok": true,
+  "detail": "{'(8, 500)': '#FAFAFA', '(8, 1000)': '#FAFAFA', '(8, 1600)': '#FAFAFA', '(1270, 900)': '#FAFAFA'}"
+ },
+ {
+  "name": "no crash/ANR lines for app in logcat",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty",
+  "ok": true,
+  "detail": "[]"
+ }
+]

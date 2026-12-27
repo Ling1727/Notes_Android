@@ -1,0 +1,247 @@
+[
+ {
+  "name": "state from scenario 5 present",
+  "ok": true,
+  "detail": "note_card_c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b / c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b.md"
+ },
+ {
+  "name": "home screen available",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "QA note opens in preview",
+  "ok": true,
+  "detail": "'QA E2E Note'"
+ },
+ {
+  "name": "preview renders the saved draft",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "title becomes QA E2E Note Edited",
+  "ok": true,
+  "detail": "'QA E2E Note Edited'"
+ },
+ {
+  "name": "content got appended text and kept raw markdown",
+  "ok": true,
+  "detail": "'Hello QA note\\n**bold** QA\\n# Heading QA\\n- item plus saved QA QA'"
+ },
+ {
+  "name": "preview title shows the unsaved new title",
+  "ok": true,
+  "detail": "'QA E2E Note Edited'"
+ },
+ {
+  "name": "preview renders the unsaved appended text",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "preview shows 未保存的更改 badge",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "system back on dirty draft opens discard dialog",
+  "ok": true,
+  "detail": "'放弃未保存的更改？'"
+ },
+ {
+  "name": "dialog explains the draft is unsaved and offers 继续编辑 / 放弃",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "discard dialog buttons are tagged",
+  "ok": true,
+  "detail": "['discard_dialog', 'discard_dialog_cancel', 'discard_dialog_confirm']"
+ },
+ {
+  "name": "继续编辑 closes the dialog",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "继续编辑 keeps the editor + dirty draft",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "back arrow reopens discard dialog",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "放弃 closes the editor to home",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home still shows the old title QA E2E Note (no Edited)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home still has 3 notes after discard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "discard did not modify the .md file",
+  "ok": true,
+  "detail": "identical"
+ },
+ {
+  "name": "discard did not touch file mtimes",
+  "ok": true,
+  "detail": "unchanged"
+ },
+ {
+  "name": "reopened note is still the old version",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "title becomes QA E2E Note Final",
+  "ok": true,
+  "detail": "'QA E2E Note Final'"
+ },
+ {
+  "name": "content has the appended text before saving",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "existing note save shows 已保存 snackbar",
+  "ok": true,
+  "detail": "'已保存'"
+ },
+ {
+  "name": "existing note save stays on editor in preview mode",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "preview title is QA E2E Note Final",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "dirty badge cleared after save",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "preview shows the saved appended text",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "saved file has well-formed front matter",
+  "ok": true,
+  "detail": "'---\\nid: \"c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9c9b\"\\ntitle: \"QA E2E Note Final\"\\ncreate'"
+ },
+ {
+  "name": "file title updated to QA E2E Note Final",
+  "ok": true,
+  "detail": "'QA E2E Note Final'"
+ },
+ {
+  "name": "file body equals the editor draft exactly",
+  "ok": true,
+  "detail": "body mismatch: 'Hello QA note\\n**bold** QA\\n# Heading QA\\n- item plus saved QA QA' vs 'Hello QA note\\n**bold** QA\\n# Heading QA\\n- item plus saved QA QA'"
+ },
+ {
+  "name": "file body keeps raw markdown + appended text",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "createdAt preserved from first save",
+  "ok": true,
+  "detail": "1798381947349 vs 1798381947349"
+ },
+ {
+  "name": "updatedAt advanced after edit",
+  "ok": true,
+  "detail": "1798382067228 > 1798381947349"
+ },
+ {
+  "name": "only the QA note file changed on disk",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no leftover temp files in notes dir",
+  "ok": true,
+  "detail": "total 40\ndrwx------ 2 u0_a220 u0_a220 4096 2026-12-27 14:34 .\ndrwxrwx--x 4 u0_a220 u0_a220 4096 2026-12-27 14:28 ..\n-rw------- 1 u0_a220 u0_a220  190 2026-12-27 14:34 c2263c4b-2ca0-4faa-9b7f-9cd6ef8a9"
+ },
+ {
+  "name": "back from saved note returns to home",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home list shows updated title QA E2E Note Final",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "home count still 3 篇",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "updated note sorts first",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "card excerpt includes the appended text",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "restart auto-logs in",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "after restart list still shows QA E2E Note Final + 3 notes",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "after restart note opens with saved title",
+  "ok": true,
+  "detail": "'QA E2E Note Final'"
+ },
+ {
+  "name": "after restart preview renders saved appended text",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "file unchanged by restart/read",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "back returns to home after restart check",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no crash/ANR lines for app in logcat",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "name": "crash buffer empty",
+  "ok": true,
+  "detail": "[]"
+ }
+]
